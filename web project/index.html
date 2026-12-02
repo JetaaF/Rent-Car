@@ -1,0 +1,488 @@
+<!-- BEGIN Olsa Salihu. -->
+<!-- Assignment C (Assignments > WM1 - Assignment C.pdf, page 2): required author marker comment -->
+<!DOCTYPE html>
+<!-- Lectures > W&M I - 02, slide 4: first HTML5 example starts with <!DOCTYPE html> -->
+<html lang="en">
+<!-- Lectures > W&M I - 08, slide 22: <html> tag with the lang attribute -->
+	<head>
+	<!-- Lectures > W&M I - 02, slide 4: <head> section of the first HTML5 example -->
+		<meta charset="utf-8">
+		<!-- Lectures > W&M I - 02, slide 4: <meta charset="utf-8"> -->
+		<meta name="description" content="Ulpiana Cars - car rental in Prishtina, Kosovo">
+		<!-- Lectures > W&M I - 03, slide 28: meta elements (name / content) -->
+		<title>Ulpiana Cars | Home</title>
+		<!-- Lectures > W&M I - 02, slide 4: <title> element -->
+		<link rel="stylesheet" type="text/css" href="css/style.css">
+		<!-- Lectures > W&M I - 05, slide 29: linking an external style sheet with <link> -->
+	</head>
+	<!-- Lectures > W&M I - 02, slide 4: <head> section of the first HTML5 example -->
+	<body>
+	<!-- Lectures > W&M I - 02, slide 4: <body> of the page -->
+		<header>
+		<!-- Lectures > W&M I - 06, slide 12: <header> element -->
+			<div class="container">
+			<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+				<a href="index.html" class="logo">Ulpiana <span>Cars</span></a>
+				<!-- Lectures > W&M I - 02, slide 15: hyperlink <a href> + Lectures > W&M I - 05, slide 35: <span> to style part of the text -->
+				<nav>
+				<!-- Lectures > W&M I - 06, slide 23: <nav> element (drop-down menu example) -->
+					<ul>
+					<!-- Lectures > W&M I - 02, slide 35: unordered list <ul> -->
+						<li><a href="index.html" class="active">Home</a></li>
+						<!-- Lectures > W&M I - 02, slide 35: list item <li> + Lectures > W&M I - 02, slide 15: hyperlink <a href> -->
+						<li><a href="about.html">About Us</a></li>
+						<!-- Lectures > W&M I - 02, slide 35: list item <li> + Lectures > W&M I - 02, slide 15: link to another page of the site -->
+						<li><a href="cars.html">Cars</a></li>
+						<!-- Lectures > W&M I - 02, slide 35: list item <li> + Lectures > W&M I - 02, slide 15: link to another page of the site -->
+						<li><a href="contact.html">Contact Us</a></li>
+						<!-- Lectures > W&M I - 02, slide 35: list item <li> + Lectures > W&M I - 02, slide 15: link to another page of the site -->
+					</ul>
+					<!-- Lectures > W&M I - 02, slide 35: unordered list <ul> -->
+				</nav>
+				<!-- Lectures > W&M I - 06, slide 23: <nav> element (drop-down menu example) -->
+			</div>
+			<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+		</header>
+		<!-- Lectures > W&M I - 06, slide 12: <header> element -->
+
+		<section class="hero">
+		<!-- Lectures > W&M I - 06, slide 12: <section> element -->
+			<div class="hero-text">
+			<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+				<p id="greeting">Welcome to Ulpiana Cars</p>
+				<!-- Lectures > W&M I - 02, slide 10: paragraph <p> + Labs > JS Lab 3, page 1: <p id=...> that JavaScript fills in -->
+				<h1>Drive Kosovo Your Way</h1>
+				<!-- Lectures > W&M I - 02, slide 13: heading <h1> -->
+				<p>Clean, reliable cars at fair prices &ndash; from small city cars to family vans.</p>
+				<!-- Lectures > W&M I - 02, slide 10: paragraph <p> + Lectures > W&M I - 08, slide 28: special character &ndash; -->
+				<a href="#booking" class="btn">Book a Car</a>
+				<!-- Lectures > W&M I - 03, slide 24: internal link to a part of the same page (href="#id") + Lectures > W&M I - 05, slide 21: class attribute -->
+				<a href="cars.html" class="btn btn-light">See Our Cars</a>
+				<!-- Lectures > W&M I - 02, slide 15: hyperlink <a href> to another page + Lectures > W&M I - 05, slide 21: class attribute -->
+			</div>
+			<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+		</section>
+		<!-- Lectures > W&M I - 06, slide 12: <section> element -->
+
+		<section class="booking" id="booking">
+		<!-- Lectures > W&M I - 06, slide 12: <section> element + Lectures > W&M I - 03, slide 24: id attribute = target for an internal link -->
+			<div class="container">
+			<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+				<h2>Book Your Car</h2>
+				<!-- Lectures > W&M I - 02, slide 13: heading <h2> -->
+				<p class="intro">Fill in the form below to reserve your car. You pay when you pick it up.</p>
+				<!-- Lectures > W&M I - 02, slide 10: paragraph <p> + Lectures > W&M I - 05, slide 21: class attribute -->
+				<form id="bookingForm" action="index.html" method="get">
+				<!-- Lectures > W&M I - 03, slide 11: <form> with action and method + Lectures > W&M I - 03, slide 24: id attribute -->
+					<div class="form-columns">
+					<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+						<fieldset>
+						<!-- Lectures > W&M I - 04, slide 25: <fieldset> groups related form fields -->
+							<legend>Your details</legend>
+							<!-- Lectures > W&M I - 04, slide 26: <legend> gives the fieldset a title -->
+							<label for="fullName">Full name</label>
+							<!-- Lectures > W&M I - 04, slide 22: <label for=...> connected to an input -->
+							<input type="text" id="fullName" name="fullName" placeholder="e.g. Arta Krasniqi" required>
+							<!-- Lectures > W&M I - 03, slide 18: text input + Lectures > W&M I - 04, slide 12: placeholder + Lectures > W&M I - 04, slide 13: required -->
+							<label for="email">Email</label>
+							<!-- Lectures > W&M I - 04, slide 22: <label for=...> connected to an input -->
+							<input type="email" id="email" name="email" placeholder="name@example.com" required>
+							<!-- Lectures > W&M I - 04, slide 11: HTML5 input type="email" + Lectures > W&M I - 04, slide 12: placeholder + Lectures > W&M I - 04, slide 13: required -->
+							<label for="phone">Phone (numbers only)</label>
+							<!-- Lectures > W&M I - 04, slide 22: <label for=...> connected to an input -->
+							<input type="tel" id="phone" name="phone" placeholder="044123456" required>
+							<!-- Lectures > W&M I - 04, slide 18: HTML5 input type="tel" + Lectures > W&M I - 04, slide 12: placeholder + Lectures > W&M I - 04, slide 13: required -->
+						</fieldset>
+						<!-- Lectures > W&M I - 04, slide 25: <fieldset> groups related form fields -->
+						<fieldset>
+						<!-- Lectures > W&M I - 04, slide 25: <fieldset> groups related form fields -->
+							<legend>Your car</legend>
+							<!-- Lectures > W&M I - 04, slide 26: <legend> gives the fieldset a title -->
+							<label for="car">Choose a car</label>
+							<!-- Lectures > W&M I - 04, slide 22: <label for=...> connected to an input -->
+							<select id="car" name="car" required>
+							<!-- Lectures > W&M I - 03, slide 19: <select> drop-down list -->
+								<option value="">-- Choose a car --</option>
+								<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+								<optgroup label="Economy - &euro;25/day">
+								<!-- Lectures > W&M I - 04, slide 27: <optgroup> groups options inside a <select> -->
+									<option value="Volkswagen Polo">Volkswagen Polo</option>
+									<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+									<option value="Toyota Yaris">Toyota Yaris</option>
+									<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+								</optgroup>
+								<!-- Lectures > W&M I - 04, slide 27: closing </optgroup> -->
+								<optgroup label="SUV - &euro;45/day">
+								<!-- Lectures > W&M I - 04, slide 27: <optgroup> groups options inside a <select> -->
+									<option value="Ford Explorer">Ford Explorer</option>
+									<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+									<option value="Toyota RAV4">Toyota RAV4</option>
+									<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+								</optgroup>
+								<!-- Lectures > W&M I - 04, slide 27: closing </optgroup> -->
+								<optgroup label="Luxury - &euro;70/day">
+								<!-- Lectures > W&M I - 04, slide 27: <optgroup> groups options inside a <select> -->
+									<option value="Mercedes C-Class">Mercedes C-Class</option>
+									<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+									<option value="BMW 5 Series">BMW 5 Series</option>
+									<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+								</optgroup>
+								<!-- Lectures > W&M I - 04, slide 27: closing </optgroup> -->
+								<optgroup label="Van - &euro;55/day">
+								<!-- Lectures > W&M I - 04, slide 27: <optgroup> groups options inside a <select> -->
+									<option value="Mercedes Vito">Mercedes Vito (8 seats)</option>
+									<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+									<option value="Ford Galaxy">Ford Galaxy (7 seats)</option>
+									<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+								</optgroup>
+								<!-- Lectures > W&M I - 04, slide 27: closing </optgroup> -->
+							</select>
+							<!-- Lectures > W&M I - 03, slide 19: closing </select> -->
+							<label for="extras">Extras</label>
+							<!-- Lectures > W&M I - 04, slide 22: <label for=...> connected to an input -->
+							<select id="extras" name="extras">
+							<!-- Lectures > W&M I - 03, slide 19: <select> drop-down list -->
+								<option value="None">No extras</option>
+								<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+								<option value="GPS">GPS (+&euro;3/day)</option>
+								<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+								<option value="Child seat">Child seat (+&euro;5/day)</option>
+								<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+								<option value="GPS and child seat">GPS and child seat (+&euro;8/day)</option>
+								<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+							</select>
+							<!-- Lectures > W&M I - 03, slide 19: closing </select> -->
+							<label for="location">Pick-up place</label>
+							<!-- Lectures > W&M I - 04, slide 22: <label for=...> connected to an input -->
+							<select id="location" name="location">
+							<!-- Lectures > W&M I - 03, slide 19: <select> drop-down list -->
+								<option value="Prishtina International Airport">Prishtina International Airport</option>
+								<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+								<option value="Prishtina City Office">Prishtina City Office</option>
+								<!-- Lectures > W&M I - 03, slide 19: <option> inside a <select> -->
+							</select>
+							<!-- Lectures > W&M I - 03, slide 19: closing </select> -->
+						</fieldset>
+						<!-- Lectures > W&M I - 04, slide 25: <fieldset> groups related form fields -->
+						<fieldset>
+						<!-- Lectures > W&M I - 04, slide 25: <fieldset> groups related form fields -->
+							<legend>Dates and times</legend>
+							<!-- Lectures > W&M I - 04, slide 26: <legend> gives the fieldset a title -->
+							<label for="pickupDate">Pick-up date</label>
+							<!-- Lectures > W&M I - 04, slide 22: <label for=...> connected to an input -->
+							<input type="date" id="pickupDate" name="pickupDate" required>
+							<!-- Lectures > W&M I - 04, slide 9: HTML5 input type="date" + Lectures > W&M I - 04, slide 13: required attribute -->
+							<label for="pickupTime">Pick-up time</label>
+							<!-- Lectures > W&M I - 04, slide 22: <label for=...> connected to an input -->
+							<input type="time" id="pickupTime" name="pickupTime" required>
+							<!-- Lectures > W&M I - 04, slide 19: HTML5 input type="time" + Lectures > W&M I - 04, slide 13: required attribute -->
+							<label for="returnDate">Return date</label>
+							<!-- Lectures > W&M I - 04, slide 22: <label for=...> connected to an input -->
+							<input type="date" id="returnDate" name="returnDate" required>
+							<!-- Lectures > W&M I - 04, slide 9: HTML5 input type="date" + Lectures > W&M I - 04, slide 13: required attribute -->
+							<label for="returnTime">Return time</label>
+							<!-- Lectures > W&M I - 04, slide 22: <label for=...> connected to an input -->
+							<input type="time" id="returnTime" name="returnTime" required>
+							<!-- Lectures > W&M I - 04, slide 19: HTML5 input type="time" + Lectures > W&M I - 04, slide 13: required attribute -->
+						</fieldset>
+						<!-- Lectures > W&M I - 04, slide 25: <fieldset> groups related form fields -->
+					</div>
+					<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+					<label for="notes">Notes (optional)</label>
+					<!-- Lectures > W&M I - 04, slide 22: <label for=...> connected to an input -->
+					<textarea id="notes" name="notes" rows="3" cols="40" placeholder="Flight number, special wishes..."></textarea>
+					<!-- Lectures > W&M I - 03, slide 18: <textarea> with rows and cols + Lectures > W&M I - 04, slide 12: placeholder -->
+					<p id="formMessage"></p>
+					<!-- Labs > JS Lab 3, page 1: empty <p id=...> that JavaScript fills with a message -->
+					<p class="center"><button type="button" onclick="bookCar()">Confirm Booking</button></p>
+					<!-- Labs > JS Lab 1, page 4: <button type="button" onclick=...> that calls a function -->
+				</form>
+				<!-- Lectures > W&M I - 03, slide 11: closing </form> -->
+				<div id="confirmation">
+				<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 03, slide 24: id attribute (shown by JavaScript) -->
+					<h3>&#10004; Booking confirmed!</h3>
+					<!-- Lectures > W&M I - 02, slide 13: heading <h3> + Lectures > W&M I - 02, slide 33: special character code &#...; -->
+					<p id="confirmationText"></p>
+					<!-- Labs > JS Lab 3, page 1: empty <p id=...> that JavaScript fills with the booking details -->
+					<p class="center"><button type="button" onclick="newBooking()">Book Another Car</button></p>
+					<!-- Labs > JS Lab 1, page 4: <button type="button" onclick=...> that calls a function -->
+				</div>
+				<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+			</div>
+			<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+		</section>
+		<!-- Lectures > W&M I - 06, slide 12: <section> element -->
+
+		<section class="about container">
+		<!-- Lectures > W&M I - 06, slide 12: <section> element -->
+			<h2>Why Ulpiana Cars?</h2>
+			<!-- Lectures > W&M I - 02, slide 13: heading <h2> -->
+			<p class="intro">Ulpiana Cars is a family-run rent-a-car company from Prishtina, named after the ancient city of Ulpiana. Since 2015 we have helped tourists, students and business travellers get around Kosovo safely and comfortably.</p>
+			<!-- Lectures > W&M I - 02, slide 10: paragraph <p> + Lectures > W&M I - 05, slide 21: class attribute -->
+			<div class="reasons">
+			<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+				<div class="reason">
+				<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+					<h3>&#10004; No hidden fees</h3>
+					<!-- Lectures > W&M I - 02, slide 13: heading <h3> + Lectures > W&M I - 02, slide 33: special character code &#...; -->
+					<p>The price you see is the price you pay. Insurance is always included.</p>
+					<!-- Lectures > W&M I - 02, slide 10: paragraph <p> -->
+				</div>
+				<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+				<div class="reason">
+				<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+					<h3>&#10004; Free cancellation</h3>
+					<!-- Lectures > W&M I - 02, slide 13: heading <h3> + Lectures > W&M I - 02, slide 33: special character code &#...; -->
+					<p>Cancel up to 24 hours before pick-up and pay nothing.</p>
+					<!-- Lectures > W&M I - 02, slide 10: paragraph <p> -->
+				</div>
+				<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+				<div class="reason">
+				<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+					<h3>&#10004; 24/7 support</h3>
+					<!-- Lectures > W&M I - 02, slide 13: heading <h3> + Lectures > W&M I - 02, slide 33: special character code &#...; -->
+					<p>Our team is one phone call away, day and night.</p>
+					<!-- Lectures > W&M I - 02, slide 10: paragraph <p> -->
+				</div>
+				<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+			</div>
+			<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+		</section>
+		<!-- Lectures > W&M I - 06, slide 12: <section> element -->
+
+		<section class="fleet-preview">
+		<!-- Lectures > W&M I - 06, slide 12: <section> element -->
+			<div class="container">
+			<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+				<h2>Our Vehicles</h2>
+				<!-- Lectures > W&M I - 02, slide 13: heading <h2> -->
+				<div class="cards">
+				<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+					<div class="card">
+					<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+						<img src="images/economy.jpg" alt="Small red economy car parked under a tree">
+						<!-- Lectures > W&M I - 02, slide 26: image from a folder: <img src="folder/file" alt="..."> -->
+						<h3>Economy</h3>
+						<!-- Lectures > W&M I - 02, slide 13: heading <h3> -->
+						<p>Perfect for the city. Low fuel use and easy to park.</p>
+						<!-- Lectures > W&M I - 02, slide 10: paragraph <p> -->
+						<p class="price">from <strong>&euro;25</strong> / day</p>
+						<!-- Lectures > W&M I - 02, slide 15: <strong> bold text + Lectures > W&M I - 02, slide 31: special character (&euro; works like &copy;) -->
+					</div>
+					<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+					<div class="card">
+					<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+						<img src="images/suv.jpg" alt="White SUV parked in the desert">
+						<!-- Lectures > W&M I - 02, slide 26: image from a folder: <img src="folder/file" alt="..."> -->
+						<h3>SUV</h3>
+						<!-- Lectures > W&M I - 02, slide 13: heading <h3> -->
+						<p>Room for five and extra space for mountain trips.</p>
+						<!-- Lectures > W&M I - 02, slide 10: paragraph <p> -->
+						<p class="price">from <strong>&euro;45</strong> / day</p>
+						<!-- Lectures > W&M I - 02, slide 15: <strong> bold text + Lectures > W&M I - 02, slide 31: special character (&euro; works like &copy;) -->
+					</div>
+					<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+					<div class="card">
+					<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+						<img src="images/luxury.jpg" alt="Grey luxury coupe on the road">
+						<!-- Lectures > W&M I - 02, slide 26: image from a folder: <img src="folder/file" alt="..."> -->
+						<h3>Luxury</h3>
+						<!-- Lectures > W&M I - 02, slide 13: heading <h3> -->
+						<p>Arrive in style for weddings and business meetings.</p>
+						<!-- Lectures > W&M I - 02, slide 10: paragraph <p> -->
+						<p class="price">from <strong>&euro;70</strong> / day</p>
+						<!-- Lectures > W&M I - 02, slide 15: <strong> bold text + Lectures > W&M I - 02, slide 31: special character (&euro; works like &copy;) -->
+					</div>
+					<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+					<div class="card">
+					<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+						<img src="images/van.jpg" alt="Silver minivan parked on the street">
+						<!-- Lectures > W&M I - 02, slide 26: image from a folder: <img src="folder/file" alt="..."> -->
+						<h3>Van</h3>
+						<!-- Lectures > W&M I - 02, slide 13: heading <h3> -->
+						<p>Up to 8 seats for big families and groups.</p>
+						<!-- Lectures > W&M I - 02, slide 10: paragraph <p> -->
+						<p class="price">from <strong>&euro;55</strong> / day</p>
+						<!-- Lectures > W&M I - 02, slide 15: <strong> bold text + Lectures > W&M I - 02, slide 31: special character (&euro; works like &copy;) -->
+					</div>
+					<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+				</div>
+				<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+				<p class="center"><button type="button" id="priceButton" onclick="togglePrices()">Show Price Table</button></p>
+				<!-- Lectures > W&M I - 09, slide 8: <button onclick=...> runs a JavaScript function -->
+				<table id="priceTable">
+				<!-- Lectures > W&M I - 03, slide 3: <table> + Lectures > W&M I - 03, slide 24: id attribute -->
+					<caption>Daily prices (insurance included)</caption>
+					<!-- Lectures > W&M I - 03, slide 3: table <caption> -->
+					<thead>
+					<!-- Lectures > W&M I - 03, slide 3: table head <thead> -->
+						<tr>
+						<!-- Lectures > W&M I - 03, slide 3: table row <tr> -->
+							<th>Car type</th>
+							<!-- Lectures > W&M I - 03, slide 3: table header cell <th> + Lectures > W&M I - 08, slide 28: &ndash; -->
+							<th>1&ndash;3 days</th>
+							<!-- Lectures > W&M I - 03, slide 3: table header cell <th> + Lectures > W&M I - 08, slide 28: &ndash; -->
+							<th>4&ndash;7 days</th>
+							<!-- Lectures > W&M I - 03, slide 3: table header cell <th> + Lectures > W&M I - 08, slide 28: &ndash; -->
+							<th>8+ days</th>
+							<!-- Lectures > W&M I - 03, slide 3: table header cell <th> + Lectures > W&M I - 08, slide 28: &ndash; -->
+						</tr>
+						<!-- Lectures > W&M I - 03, slide 3: table row <tr> -->
+					</thead>
+					<!-- Lectures > W&M I - 03, slide 3: table head <thead> -->
+					<tbody>
+					<!-- Lectures > W&M I - 03, slide 3: table body <tbody> -->
+						<tr>
+						<!-- Lectures > W&M I - 03, slide 3: table row <tr> -->
+							<td>Economy</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> -->
+							<td>&euro;25</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+							<td>&euro;22</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+							<td>&euro;19</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+						</tr>
+						<!-- Lectures > W&M I - 03, slide 3: table row <tr> -->
+						<tr>
+						<!-- Lectures > W&M I - 03, slide 3: table row <tr> -->
+							<td>SUV</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> -->
+							<td>&euro;45</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+							<td>&euro;40</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+							<td>&euro;35</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+						</tr>
+						<!-- Lectures > W&M I - 03, slide 3: table row <tr> -->
+						<tr>
+						<!-- Lectures > W&M I - 03, slide 3: table row <tr> -->
+							<td>Luxury</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> -->
+							<td>&euro;70</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+							<td>&euro;65</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+							<td>&euro;60</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+						</tr>
+						<!-- Lectures > W&M I - 03, slide 3: table row <tr> -->
+						<tr>
+						<!-- Lectures > W&M I - 03, slide 3: table row <tr> -->
+							<td>Van</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> -->
+							<td>&euro;55</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+							<td>&euro;50</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+							<td>&euro;45</td>
+							<!-- Lectures > W&M I - 03, slide 3: table data cell <td> + Lectures > W&M I - 02, slide 31: special character (&euro;) -->
+						</tr>
+						<!-- Lectures > W&M I - 03, slide 3: table row <tr> -->
+					</tbody>
+					<!-- Lectures > W&M I - 03, slide 3: table body <tbody> -->
+				</table>
+				<!-- Lectures > W&M I - 03, slide 3: closing </table> -->
+			</div>
+			<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+		</section>
+		<!-- Lectures > W&M I - 06, slide 12: <section> element -->
+
+		<section class="services container">
+		<!-- Lectures > W&M I - 06, slide 12: <section> element -->
+			<h2>Our Services</h2>
+			<!-- Lectures > W&M I - 02, slide 13: heading <h2> -->
+			<div class="service">
+			<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+				<img src="images/airport.jpg" alt="Man loading luggage into a car trunk">
+				<!-- Lectures > W&M I - 02, slide 26: image from a folder: <img src="folder/file" alt="..."> -->
+				<div class="service-text">
+				<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+					<h3>Airport Pick-up &amp; Drop-off</h3>
+					<!-- Lectures > W&M I - 02, slide 13: heading <h3> + Lectures > W&M I - 02, slide 31: special character &amp; -->
+					<p>We meet you at Prishtina International Airport with your car ready to go. When your trip is over, simply leave it at the airport.</p>
+					<!-- Lectures > W&M I - 02, slide 10: paragraph <p> -->
+				</div>
+				<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+			</div>
+			<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+			<div class="service">
+			<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+				<img src="images/gps.jpg" alt="GPS navigation screen inside a car">
+				<!-- Lectures > W&M I - 02, slide 26: image from a folder: <img src="folder/file" alt="..."> -->
+				<div class="service-text">
+				<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+					<h3>GPS Navigation</h3>
+					<!-- Lectures > W&M I - 02, slide 13: heading <h3> -->
+					<p>Add a GPS device with up-to-date maps of Kosovo and the region for only &euro;3 per day.</p>
+					<!-- Lectures > W&M I - 02, slide 10: paragraph <p> -->
+				</div>
+				<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+			</div>
+			<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+			<div class="service">
+			<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+				<img src="images/childseat.jpg" alt="Child car seat">
+				<!-- Lectures > W&M I - 02, slide 26: image from a folder: <img src="folder/file" alt="..."> -->
+				<div class="service-text">
+				<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+					<h3>Child Seats</h3>
+					<!-- Lectures > W&M I - 02, slide 13: heading <h3> -->
+					<p>Safe, clean child and baby seats for every age, installed for you before pick-up.</p>
+					<!-- Lectures > W&M I - 02, slide 10: paragraph <p> -->
+				</div>
+				<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+			</div>
+			<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+			<div class="service">
+			<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+				<img src="images/keys.jpg" alt="Car key with a remote control">
+				<!-- Lectures > W&M I - 02, slide 26: image from a folder: <img src="folder/file" alt="..."> -->
+				<div class="service-text">
+				<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+					<h3>Long-Term Rental</h3>
+					<!-- Lectures > W&M I - 02, slide 13: heading <h3> -->
+					<p>Need a car for a month or more? Ask about our special monthly prices for students and companies.</p>
+					<!-- Lectures > W&M I - 02, slide 10: paragraph <p> -->
+				</div>
+				<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+			</div>
+			<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+		</section>
+		<!-- Lectures > W&M I - 06, slide 12: <section> element -->
+
+		<section class="cta">
+		<!-- Lectures > W&M I - 06, slide 12: <section> element -->
+			<h2>Ready for the road?</h2>
+			<!-- Lectures > W&M I - 02, slide 13: heading <h2> -->
+			<p>Book online in less than two minutes &ndash; no payment needed now.</p>
+			<!-- Lectures > W&M I - 02, slide 10: paragraph <p> + Lectures > W&M I - 08, slide 28: special character &ndash; -->
+			<a href="#booking" class="btn">Book Now</a>
+			<!-- Lectures > W&M I - 03, slide 24: internal link to a part of the same page (href="#id") + Lectures > W&M I - 05, slide 21: class attribute -->
+		</section>
+		<!-- Lectures > W&M I - 06, slide 12: <section> element -->
+
+		<footer>
+		<!-- Lectures > W&M I - 08, slide 25: <footer> element -->
+			<div class="container">
+			<!-- Lectures > W&M I - 06, slide 9: <div> box + Lectures > W&M I - 05, slide 21: class attribute -->
+				<p><strong>Ulpiana Cars</strong> &ndash; Rr. Agim Ramadani 15, 10000 Prishtina, Kosovo</p>
+				<!-- Lectures > W&M I - 02, slide 10: paragraph <p> + Lectures > W&M I - 08, slide 28: special character &ndash; -->
+				<p>Phone: +383 44 123 456 | Email: <a href="mailto:info@ulpianacars.com">info@ulpianacars.com</a></p>
+				<!-- Lectures > W&M I - 02, slide 17: linking to an email address with mailto: -->
+				<p>&copy; 2026 Ulpiana Cars. Web &amp; Mobile I &ndash; Group C</p>
+				<!-- Lectures > W&M I - 02, slide 10: paragraph <p> + Lectures > W&M I - 08, slide 28: special character &ndash; -->
+			</div>
+			<!-- Lectures > W&M I - 06, slide 9: closing </div> -->
+		</footer>
+		<!-- Lectures > W&M I - 08, slide 25: <footer> element -->
+
+		<script src="js/script.js"></script>
+		<!-- Lectures > W&M I - 09, slide 27: external JavaScript file loaded with <script src> -->
+	</body>
+	<!-- Lectures > W&M I - 02, slide 4: <body> of the page -->
+</html>
+<!-- Lectures > W&M I - 02, slide 4: closing </html> tag from the first HTML5 example -->
+<!-- END Olsa Salihu. -->
+<!-- Assignment C (Assignments > WM1 - Assignment C.pdf, page 2): required author marker comment -->
