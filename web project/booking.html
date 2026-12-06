@@ -42,18 +42,34 @@
 						<label for="carType">Vehicle type <span class="required">*</span></label>
 						<select id="carType" onchange="updateSummary()">
 							<option value="">-- Choose a car --</option>
-							<option value="Economy">Economy &ndash; &euro;25 / day</option>
-							<option value="SUV">SUV &ndash; &euro;45 / day</option>
-							<option value="Van">Van &ndash; &euro;55 / day</option>
-							<option value="Luxury">Luxury &ndash; &euro;70 / day</option>
+							<optgroup label="Economy">
+								<option value="Volkswagen Polo">Volkswagen Polo &ndash; &euro;25 / day</option>
+								<option value="Toyota Yaris">Toyota Yaris &ndash; &euro;28 / day</option>
+							</optgroup>
+							<optgroup label="Sedan">
+								<option value="Skoda Octavia">Skoda Octavia &ndash; &euro;40 / day</option>
+								<option value="Volkswagen Passat Variant">Volkswagen Passat Variant &ndash; &euro;50 / day</option>
+							</optgroup>
+							<optgroup label="SUV">
+								<option value="Toyota RAV4">Toyota RAV4 &ndash; &euro;45 / day</option>
+							</optgroup>
+							<optgroup label="Van">
+								<option value="Mercedes-Benz Vito">Mercedes-Benz Vito &ndash; &euro;55 / day</option>
+							</optgroup>
+							<optgroup label="Luxury">
+								<option value="Mercedes-Benz E-Class">Mercedes-Benz E-Class &ndash; &euro;70 / day</option>
+								<option value="BMW 2 Series Convertible">BMW 2 Series Convertible &ndash; &euro;80 / day</option>
+							</optgroup>
 						</select>
 						<p class="error" id="carTypeError"></p>
 
 						<p class="group-label">Extra services</p>
+						<label class="check"><input type="checkbox" id="airport" onchange="updateSummary()"> Airport pick-up &amp; drop-off (free)</label>
 						<label class="check"><input type="checkbox" id="gps" onchange="updateSummary()"> GPS navigation (&euro;3 / day)</label>
-						<label class="check"><input type="checkbox" id="childSeat" onchange="updateSummary()"> Child seat (&euro;5 / day)</label>
-						<label class="check"><input type="checkbox" id="extraDriver" onchange="updateSummary()"> Additional driver (&euro;7 / day)</label>
-						<label class="check"><input type="checkbox" id="airport" onchange="updateSummary()"> Airport pick-up (&euro;15 one time)</label>
+						<label class="check"><input type="checkbox" id="childSeat" onchange="updateSummary()"> Child seat (&euro;4 / day)</label>
+						<label class="check"><input type="checkbox" id="insurance" onchange="updateSummary()"> Full coverage insurance (&euro;10 / day)</label>
+						<label class="check"><input type="checkbox" id="delivery" onchange="updateSummary()"> Delivery to your address (&euro;10 one time)</label>
+						<label class="check"><input type="checkbox" id="extraDriver" onchange="updateSummary()"> Additional driver (&euro;5 / day)</label>
 					</div>
 
 					<div class="form-step">
@@ -140,6 +156,7 @@
 		</footer>
 
 		<script src="js/booking.js"></script>
+		<script src="js/cars.js"></script>
 	</body>
 </html>
 <!-- END JETA FAZLIU -->

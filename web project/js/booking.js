@@ -1,17 +1,23 @@
 /* BEGIN JETA FAZLIU */
 
 var carPrices = {
-	"Economy": 25,
-	"SUV": 45,
-	"Van": 55,
-	"Luxury": 70
+	"Volkswagen Polo": 25,
+	"Toyota Yaris": 28,
+	"Skoda Octavia": 40,
+	"Volkswagen Passat Variant": 50,
+	"Toyota RAV4": 45,
+	"Mercedes-Benz Vito": 55,
+	"Mercedes-Benz E-Class": 70,
+	"BMW 2 Series Convertible": 80
 };
 
 var extras = [
+	{ id: "airport", name: "Airport pick-up & drop-off", price: 0, perDay: false },
 	{ id: "gps", name: "GPS", price: 3, perDay: true },
-	{ id: "childSeat", name: "Child seat", price: 5, perDay: true },
-	{ id: "extraDriver", name: "Additional driver", price: 7, perDay: true },
-	{ id: "airport", name: "Airport pick-up", price: 15, perDay: false }
+	{ id: "childSeat", name: "Child seat", price: 4, perDay: true },
+	{ id: "insurance", name: "Full coverage insurance", price: 10, perDay: true },
+	{ id: "delivery", name: "Delivery to your address", price: 10, perDay: false },
+	{ id: "extraDriver", name: "Additional driver", price: 5, perDay: true }
 ];
 
 function getValue(id) {

@@ -29,4 +29,18 @@ function filterCars(category, clickedButton) {
 		count.innerHTML = "Showing " + shown + " cars";
 	}
 }
+
+function prefillCar() {
+	var carSelect = document.getElementById("carType");
+	var car = new URLSearchParams(window.location.search).get("car");
+
+	if (carSelect == null || car == null) {
+		return;
+	}
+
+	carSelect.value = car;
+	updateSummary();
+}
+
+prefillCar();
 /* END EDA LLUKA */
