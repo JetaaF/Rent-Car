@@ -1,4 +1,4 @@
-/* Eda's page starts here */
+/* BEGIN EDA LLUKA */
 function filterCars(category, clickedButton) {
 	var cars = document.getElementsByClassName("car-card");
 	var buttons = document.getElementsByClassName("filter-btn");
@@ -29,4 +29,4 @@ function filterCars(category, clickedButton) {
 		count.innerHTML = "Showing " + shown + " cars";
 	}
 }
-/* Fleet & Services page ends here */
+/* END EDA LLUKA */

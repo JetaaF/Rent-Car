@@ -1,4 +1,4 @@
-/* Olsa's work starts here */
+/* BEGIN OLSA SALIHU */
 function switchCars() {
 	var featured = document.getElementById("featuredCars");
 	var deals = document.getElementById("deals");
@@ -17,4 +17,4 @@ function switchCars() {
 		button.innerHTML = "Show Featured Cars";
 	}
 }
-/* Olsa's work ends here */
+/* END OLSA SALIHU */
