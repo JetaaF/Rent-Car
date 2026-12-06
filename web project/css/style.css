@@ -373,6 +373,66 @@ footer a {
 		width: 98%;
 	}
 }
+
+.basics .service {
+	padding: 0 15px 10px 15px;
+	box-sizing: border-box;
+}
+
+.contact-form {
+	width: 60%;
+	margin: 0 auto;
+	padding: 20px 30px;
+	box-sizing: border-box;
+	background-color: white;
+	border-top: 4px solid #e8742a;
+	border-radius: 0 0 10px 10px;
+}
+
+.contact-form label {
+	display: block;
+	font-weight: bold;
+	color: #1c2b4a;
+	margin: 12px 0 5px 0;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+	width: 100%;
+	padding: 8px;
+	box-sizing: border-box;
+	font-size: 1em;
+	font-family: "Segoe UI", Arial, sans-serif;
+	border: 1px solid #bbbbbb;
+	border-radius: 6px;
+}
+
+.note {
+	color: #777777;
+	font-size: 0.9em;
+}
+
+#formMessage {
+	color: #c0392b;
+	font-weight: bold;
+	text-align: center;
+}
+
+#confirmation {
+	display: none;
+	text-align: center;
+}
+
+#confirmation h3 {
+	color: #1e8449;
+}
+
+@media all and (max-width: 580px) {
+	.contact-form {
+		width: 96%;
+	}
+}
 /* END DEA GJEVUKAJ */
 
 /* BEGIN JETA FAZLIU */
