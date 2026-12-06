@@ -86,7 +86,10 @@ function updateSummary() {
 		setHTML("sumDayPrice", "&euro;" + dayPrice);
 	}
 
+	var perDay = "";
 	if (days == 0) {
+		days = 1;
+		perDay = " / day";
 		setHTML("sumDays", "&ndash;");
 	} else {
 		setHTML("sumDays", days);
@@ -95,9 +98,9 @@ function updateSummary() {
 	var carTotal = dayPrice * days;
 	var extrasTotal = getExtrasTotal(days);
 
-	setHTML("sumCarTotal", "&euro;" + carTotal);
-	setHTML("sumExtras", "&euro;" + extrasTotal);
-	setHTML("sumTotal", "&euro;" + (carTotal + extrasTotal));
+	setHTML("sumCarTotal", "&euro;" + carTotal + perDay);
+	setHTML("sumExtras", "&euro;" + extrasTotal + perDay);
+	setHTML("sumTotal", "&euro;" + (carTotal + extrasTotal) + perDay);
 }
 
 function showError(fieldId, errorId, message) {
