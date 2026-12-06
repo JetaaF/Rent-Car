@@ -1,0 +1,103 @@
+/* Fleet & Services page starts here */
+/* Uses the colors and layout from style.css; only adds what this page needs */
+
+.filters {
+	margin-bottom: 10px;
+}
+
+.filter-btn {
+	background-color: white;
+	color: #e8742a;
+	margin: 4px;
+	cursor: pointer;
+}
+
+.filter-btn.active {
+	background-color: #e8742a;
+	color: white;
+}
+
+#carCount {
+	color: #777777;
+	font-size: 0.95em;
+}
+
+.car-card {
+	position: relative;
+	padding-bottom: 20px;
+	text-align: center;
+}
+
+.car-card h3 {
+	color: #1c2b4a;
+}
+
+.badge {
+	position: absolute;
+	top: 10px;
+	left: 10px;
+	background-color: #1c2b4a;
+	color: white;
+	font-size: 0.8em;
+	font-weight: bold;
+	padding: 4px 10px;
+	border-radius: 20px;
+}
+
+.specs {
+	list-style: none;
+	margin: 10px 15px;
+	padding: 0;
+	font-size: 0.9em;
+	color: #555555;
+}
+
+.specs li {
+	display: inline-block;
+	margin: 3px 6px;
+}
+
+.book-btn {
+	display: inline-block;
+	margin-top: 5px;
+	padding: 8px 20px;
+	font-size: 0.9em;
+}
+
+.btn-outline {
+	background-color: white;
+	color: #e8742a;
+}
+
+.btn-outline:hover {
+	background-color: #e8742a;
+	color: white;
+}
+
+.services {
+	padding-bottom: 40px;
+}
+
+.service {
+	min-height: 330px;
+	margin-bottom: 15px;
+}
+
+.service h3 {
+	color: #1c2b4a;
+}
+
+.service-icon {
+	height: 150px;
+	line-height: 150px;
+	font-size: 4em;
+	background-color: #f7f5f2;
+	border-bottom: 4px solid #e8742a;
+}
+
+@media all and (max-width: 580px) {
+	.service {
+		min-height: 0;
+	}
+}
+/* Fleet & Services page ends here */

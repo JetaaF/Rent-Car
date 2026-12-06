@@ -1,0 +1,219 @@
+<!-- Fleet & Services page starts here -->
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>Ulpiana Cars | Fleet &amp; Services</title>
+		<link rel="stylesheet" type="text/css" href="css/style.css">
+		<link rel="stylesheet" type="text/css" href="css/cars.css">
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<a href="index.html" class="logo">Ulpiana <span>Cars</span></a>
+				<nav>
+					<ul>
+						<li><a href="index.html">Home</a></li>
+						<li><a href="about.html">About Us</a></li>
+						<li><a href="cars.html" class="active">Cars</a></li>
+						<li><a href="about.html#contact">Contact Us</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<section class="hero">
+			<h1>Our Fleet &amp; Services</h1>
+			<p>From small city cars to 8-seat vans &ndash; pick the car that fits your trip, then add the extras you need.</p>
+			<a href="#fleet" class="btn">Browse Cars</a>
+		</section>
+
+		<section class="showcase container" id="fleet">
+			<h2>Choose Your Car</h2>
+			<p class="intro">Every price below is per day and already includes insurance and unlimited kilometres inside Kosovo. Use the buttons to show only the type of car you are looking for.</p>
+
+			<p class="center filters">
+				<button type="button" class="filter-btn active" onclick="filterCars('all', this)">All</button>
+				<button type="button" class="filter-btn" onclick="filterCars('economy', this)">Economy</button>
+				<button type="button" class="filter-btn" onclick="filterCars('sedan', this)">Sedan</button>
+				<button type="button" class="filter-btn" onclick="filterCars('suv', this)">SUV</button>
+				<button type="button" class="filter-btn" onclick="filterCars('luxury', this)">Luxury</button>
+				<button type="button" class="filter-btn" onclick="filterCars('family', this)">Family</button>
+			</p>
+			<p class="center" id="carCount">Showing all 8 cars</p>
+
+			<div class="cards" id="carList">
+				<div class="card car-card" data-category="economy">
+					<img src="images/economy.jpg" alt="Small red economy car">
+					<span class="badge">Economy</span>
+					<h3>Volkswagen Polo</h3>
+					<ul class="specs">
+						<li>&#9881; Manual</li>
+						<li>&#128100; 5 seats</li>
+						<li>&#9981; Petrol</li>
+					</ul>
+					<p class="price">&euro;25 / day</p>
+					<a href="booking.html?car=Volkswagen%20Polo" class="btn book-btn">Book This Car</a>
+				</div>
+
+				<div class="card car-card" data-category="economy">
+					<img src="images/deal-hatchback.jpg" alt="Blue hatchback car">
+					<span class="badge">Economy</span>
+					<h3>Toyota Yaris</h3>
+					<ul class="specs">
+						<li>&#9881; Automatic</li>
+						<li>&#128100; 5 seats</li>
+						<li>&#9981; Hybrid</li>
+					</ul>
+					<p class="price">&euro;28 / day</p>
+					<a href="booking.html?car=Toyota%20Yaris" class="btn book-btn">Book This Car</a>
+				</div>
+
+				<div class="card car-card" data-category="sedan">
+					<img src="images/deal-sedan.jpg" alt="White sedan by the sea">
+					<span class="badge">Sedan</span>
+					<h3>Skoda Octavia</h3>
+					<ul class="specs">
+						<li>&#9881; Manual</li>
+						<li>&#128100; 5 seats</li>
+						<li>&#9981; Diesel</li>
+					</ul>
+					<p class="price">&euro;40 / day</p>
+					<a href="booking.html?car=Skoda%20Octavia" class="btn book-btn">Book This Car</a>
+				</div>
+
+				<div class="card car-card" data-category="sedan family">
+					<img src="images/deal-wagon.jpg" alt="Light blue station wagon">
+					<span class="badge">Sedan</span>
+					<h3>Volkswagen Passat Variant</h3>
+					<ul class="specs">
+						<li>&#9881; Manual</li>
+						<li>&#128100; 5 seats</li>
+						<li>&#9981; Diesel</li>
+					</ul>
+					<p class="price">&euro;50 / day</p>
+					<a href="booking.html?car=Volkswagen%20Passat%20Variant" class="btn book-btn">Book This Car</a>
+				</div>
+
+				<div class="card car-card" data-category="suv family">
+					<img src="images/suv.jpg" alt="White SUV in the desert">
+					<span class="badge">SUV</span>
+					<h3>Toyota RAV4</h3>
+					<ul class="specs">
+						<li>&#9881; Automatic</li>
+						<li>&#128100; 5 seats</li>
+						<li>&#9981; Hybrid</li>
+					</ul>
+					<p class="price">&euro;45 / day</p>
+					<a href="booking.html?car=Toyota%20RAV4" class="btn book-btn">Book This Car</a>
+				</div>
+
+				<div class="card car-card" data-category="family">
+					<img src="images/van.jpg" alt="Silver minivan">
+					<span class="badge">Van</span>
+					<h3>Mercedes-Benz Vito</h3>
+					<ul class="specs">
+						<li>&#9881; Manual</li>
+						<li>&#128100; 8 seats</li>
+						<li>&#9981; Diesel</li>
+					</ul>
+					<p class="price">&euro;55 / day</p>
+					<a href="booking.html?car=Mercedes-Benz%20Vito" class="btn book-btn">Book This Car</a>
+				</div>
+
+				<div class="card car-card" data-category="luxury">
+					<img src="images/luxury.jpg" alt="Grey luxury car on the road">
+					<span class="badge">Luxury</span>
+					<h3>Mercedes-Benz E-Class</h3>
+					<ul class="specs">
+						<li>&#9881; Automatic</li>
+						<li>&#128100; 5 seats</li>
+						<li>&#9981; Diesel</li>
+					</ul>
+					<p class="price">&euro;70 / day</p>
+					<a href="booking.html?car=Mercedes-Benz%20E-Class" class="btn book-btn">Book This Car</a>
+				</div>
+
+				<div class="card car-card" data-category="luxury">
+					<img src="images/deal-convertible.jpg" alt="Silver convertible car">
+					<span class="badge">Luxury</span>
+					<h3>BMW 2 Series Convertible</h3>
+					<ul class="specs">
+						<li>&#9881; Automatic</li>
+						<li>&#128100; 4 seats</li>
+						<li>&#9981; Petrol</li>
+					</ul>
+					<p class="price">&euro;80 / day</p>
+					<a href="booking.html?car=BMW%202%20Series%20Convertible" class="btn book-btn">Book This Car</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="services" id="extras">
+			<div class="container">
+				<h2>Extra Services</h2>
+				<p class="intro">Make your trip easier with a few extras. You can choose any of them when you book, or ask for them at the counter.</p>
+				<div class="service">
+					<img src="images/airport.jpg" alt="Luggage going into a car">
+					<h3>Airport Pick-up &amp; Drop-off</h3>
+					<p>Your car waits at Prishtina Airport arrivals hall.</p>
+					<p class="price">Free</p>
+				</div>
+				<div class="service">
+					<img src="images/gps.jpg" alt="GPS screen in a car">
+					<h3>GPS Navigation</h3>
+					<p>Up-to-date maps of Kosovo and the region.</p>
+					<p class="price">&euro;3 / day</p>
+				</div>
+				<div class="service">
+					<img src="images/childseat.jpg" alt="Child car seat">
+					<h3>Child Seat</h3>
+					<p>Safe seats for babies and children of every age.</p>
+					<p class="price">&euro;4 / day</p>
+				</div>
+				<div class="service">
+					<div class="service-icon">&#128737;</div>
+					<h3>Full Coverage Insurance</h3>
+					<p>Zero deposit and zero excess for total peace of mind.</p>
+					<p class="price">&euro;10 / day</p>
+				</div>
+				<div class="service">
+					<div class="service-icon">&#128666;</div>
+					<h3>Delivery to Your Address</h3>
+					<p>We bring the car to your hotel or home in Prishtina.</p>
+					<p class="price">&euro;10 one-time</p>
+				</div>
+				<div class="service">
+					<div class="service-icon">&#128101;</div>
+					<h3>Additional Driver</h3>
+					<p>Share the driving on long trips with a second driver.</p>
+					<p class="price">&euro;5 / day</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="why container">
+			<h2>Ready to Go?</h2>
+			<p class="intro">Found the right car? Book online in a few minutes, or contact us and we will help you choose.</p>
+			<p class="center">
+				<a href="booking.html" class="btn">Book Now</a>
+				&nbsp;
+				<a href="about.html#contact" class="btn btn-outline">Ask a Question</a>
+			</p>
+		</section>
+
+		<footer>
+			<p class="footer-links">
+				<a href="index.html">Home</a> |
+				<a href="about.html">About Us</a> |
+				<a href="cars.html">Cars</a> |
+				<a href="about.html#contact">Contact Us</a>
+			</p>
+			<p>Rr. Agim Ramadani 15, Prishtina | +383 44 123 456 | <a href="mailto:info@ulpianacars.com">info@ulpianacars.com</a></p>
+			<p>&copy; 2026 Ulpiana Cars &ndash; Group C</p>
+		</footer>
+
+		<script src="js/cars.js"></script>
+	</body>
+</html>
+<!-- Fleet & Services page ends here -->
