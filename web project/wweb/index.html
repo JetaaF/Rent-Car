@@ -1,0 +1,154 @@
+<!-- Olsa's work starts here -->
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>Ulpiana Cars | Home</title>
+		<link rel="stylesheet" type="text/css" href="css/style.css">
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<a href="index.html" class="logo">Ulpiana <span>Cars</span></a>
+				<nav>
+					<ul>
+						<li><a href="index.html" class="active">Home</a></li>
+						<li><a href="about.html">About Us</a></li>
+						<li><a href="cars.html">Cars</a></li>
+						<li><a href="contact.html">Contact Us</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<section class="hero">
+			<h1>Drive Kosovo Your Way</h1>
+			<p>Clean, reliable rental cars in Prishtina &ndash; from small city cars to family vans.</p>
+			<a href="cars.html" class="btn">See Our Cars</a>
+		</section>
+
+		<section class="welcome container">
+			<h2>Welcome to Ulpiana Cars</h2>
+			<p>Ulpiana Cars is a family-run car rental company from Prishtina, named after the ancient Roman city of Ulpiana, just a few kilometres south of the capital. We started in 2015 with only five cars and one small office, and today we have more than forty vehicles that are cleaned, checked and ready for the road every day.</p>
+			<p>Our customers are tourists who want to see Kosovo at their own pace, students who need a car for a weekend at home, families visiting from abroad and business travellers with a busy schedule. Whatever the reason for your trip, we help you find the right car at a fair price, without long forms or hidden costs.</p>
+			<p>Every rental includes insurance, unlimited kilometres inside Kosovo and help on the road if anything goes wrong. You can pick up your car at our office in the city centre or directly at Prishtina International Airport.</p>
+		</section>
+
+		<section class="showcase container">
+			<h2 id="showcaseTitle">Featured Cars</h2>
+			<p class="intro">Here are the four car types our customers choose most often. Click on any car to see the full list of models, prices and details on our Cars page.</p>
+			<p class="center"><button type="button" id="showcaseButton" onclick="switchCars()">Show This Week's Deals</button></p>
+			<div class="cards" id="featuredCars">
+				<a href="cars.html" class="card">
+					<img src="images/economy.jpg" alt="Small red economy car">
+					<h3>Economy</h3>
+					<p>Perfect for the city and easy to park.</p>
+					<p class="price">from &euro;25 / day</p>
+				</a>
+				<a href="cars.html" class="card">
+					<img src="images/suv.jpg" alt="White SUV in the desert">
+					<h3>SUV</h3>
+					<p>Room for five and space for mountain trips.</p>
+					<p class="price">from &euro;45 / day</p>
+				</a>
+				<a href="cars.html" class="card">
+					<img src="images/luxury.jpg" alt="Grey luxury car on the road">
+					<h3>Luxury</h3>
+					<p>Arrive in style for weddings and meetings.</p>
+					<p class="price">from &euro;70 / day</p>
+				</a>
+				<a href="cars.html" class="card">
+					<img src="images/van.jpg" alt="Silver minivan">
+					<h3>Van</h3>
+					<p>Up to 8 seats for families and groups.</p>
+					<p class="price">from &euro;55 / day</p>
+				</a>
+			</div>
+			<div class="cards" id="deals">
+				<a href="cars.html" class="card">
+					<img src="images/deal-convertible.jpg" alt="Silver convertible car">
+					<h3>Weekend Convertible</h3>
+					<p>Friday to Sunday with the roof down.</p>
+					<p class="price">&euro;60 / day <del>&euro;80</del></p>
+				</a>
+				<a href="cars.html" class="card">
+					<img src="images/deal-sedan.jpg" alt="White sedan by the sea">
+					<h3>7 Days, Pay 6</h3>
+					<p>Rent a sedan for a week, get one day free.</p>
+					<p class="price">&euro;35 / day <del>&euro;40</del></p>
+				</a>
+				<a href="cars.html" class="card">
+					<img src="images/deal-hatchback.jpg" alt="Blue hatchback car">
+					<h3>Student Deal</h3>
+					<p>Show your student card and save.</p>
+					<p class="price">&euro;20 / day <del>&euro;25</del></p>
+				</a>
+				<a href="cars.html" class="card">
+					<img src="images/deal-wagon.jpg" alt="Light blue station wagon">
+					<h3>Family Trip</h3>
+					<p>Big trunk for all the luggage.</p>
+					<p class="price">&euro;40 / day <del>&euro;50</del></p>
+				</a>
+			</div>
+		</section>
+
+		<section class="services">
+			<div class="container">
+				<h2>Our Services</h2>
+				<p class="intro">A good trip is about more than the car. These extra services make your rental easier from the moment you land until the day you return the keys.</p>
+				<div class="service">
+					<img src="images/airport.jpg" alt="Luggage going into a car">
+					<h3>Airport Pick-up</h3>
+					<p>Your car waits for you at Prishtina Airport.</p>
+				</div>
+				<div class="service">
+					<img src="images/gps.jpg" alt="GPS screen in a car">
+					<h3>GPS Navigation</h3>
+					<p>Up-to-date maps for only &euro;3 per day.</p>
+				</div>
+				<div class="service">
+					<img src="images/childseat.jpg" alt="Child car seat">
+					<h3>Child Seats</h3>
+					<p>Safe seats for every age, ready at pick-up.</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="why container">
+			<h2>Why Choose Us</h2>
+			<p class="intro">There are many rental companies in Kosovo, but our customers keep coming back. Here are three reasons why.</p>
+			<div class="reason">
+				<h3>&#10004; Clear prices</h3>
+				<p>The price you see is the price you pay. Insurance is included.</p>
+			</div>
+			<div class="reason">
+				<h3>&#10004; Flexible pick-up</h3>
+				<p>Pick up and return your car at any time of the day.</p>
+			</div>
+			<div class="reason">
+				<h3>&#10004; 24/7 support</h3>
+				<p>Our team is one phone call away, day and night.</p>
+			</div>
+		</section>
+
+		<section class="tips container">
+			<h2>Driving in Kosovo</h2>
+			<p>Driving in Kosovo is easy and the roads between the main cities are in good condition. From Prishtina you can reach Prizren in about one hour, Peja and the Rugova Canyon in about one and a half hours, and the Gadime Cave in less than thirty minutes. Signs are written in Albanian and Serbian, and many also use English.</p>
+			<p>In winter the mountain roads can be covered with snow, so all our cars get winter tyres from November to March. In summer we recommend starting long trips early in the morning to avoid the heat. If you are not sure which route to take, our team is always happy to help you plan your trip.</p>
+		</section>
+
+		<footer>
+			<p class="footer-links">
+				<a href="index.html">Home</a> |
+				<a href="about.html">About Us</a> |
+				<a href="cars.html">Cars</a> |
+				<a href="contact.html">Contact Us</a>
+			</p>
+			<p>Rr. Agim Ramadani 15, Prishtina | +383 44 123 456 | <a href="mailto:info@ulpianacars.com">info@ulpianacars.com</a></p>
+			<p>&copy; 2026 Ulpiana Cars &ndash; Group C</p>
+		</footer>
+
+		<script src="js/script.js"></script>
+	</body>
+</html>
+<!-- Olsa's work ends here -->
