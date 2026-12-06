@@ -5,6 +5,8 @@
 		<meta charset="utf-8">
 		<title>Ulpiana Cars | About &amp; Contact</title>
 		<link rel="stylesheet" type="text/css" href="css/style.css">
+		<link rel="stylesheet" type="text/css" href="css/booking.css">
+		<link rel="stylesheet" type="text/css" href="css/about.css">
 	</head>
 	<body>
 		<header>
@@ -13,8 +15,8 @@
 				<nav>
 					<ul>
 						<li><a href="index.html">Home</a></li>
-						<li><a href="cars.html">Cars</a></li>
 						<li><a href="booking.html" class="nav-book">Book Now</a></li>
+						<li><a href="cars.html">Cars</a></li>
 						<li><a href="about.html" class="active">About Us</a></li>
 						<li><a href="about.html#contact">Contact Us</a></li>
 					</ul>
@@ -86,9 +88,35 @@
 			</div>
 			<div class="reason">
 				<h3>&#128336; Opening Hours</h3>
+				<p id="openBadge" class="open-badge"></p>
 				<p>Mon &ndash; Sat: 08:00 &ndash; 20:00<br>Sunday: 10:00 &ndash; 16:00</p>
 				<p>Airport desk: open 24/7</p>
 			</div>
+		</section>
+
+		<section class="faq container">
+			<h2>Frequently Asked Questions</h2>
+			<p class="intro">Click on a question to see the answer.</p>
+			<details>
+				<summary>Can I drive the car outside Kosovo?</summary>
+				<p>Yes, you can drive to Albania, North Macedonia and Montenegro. Please tell us when you book so we can prepare the green card insurance.</p>
+			</details>
+			<details>
+				<summary>Do I need to pay a deposit?</summary>
+				<p>Yes. We hold a deposit on your card at pick-up and release it when you return the car without damage.</p>
+			</details>
+			<details>
+				<summary>What happens if I return the car late?</summary>
+				<p>You have 1 hour of free extra time. After that, we charge one extra day.</p>
+			</details>
+			<details>
+				<summary>Can someone else drive the car?</summary>
+				<p>Yes, if you add an additional driver when you book. That driver must also be 21 or older and show their licence.</p>
+			</details>
+			<details>
+				<summary>What if the car breaks down?</summary>
+				<p>Call our 24/7 support line at +383 44 123 456 and we will send help or a replacement car.</p>
+			</details>
 		</section>
 
 		<section class="why container" id="message">
@@ -98,10 +126,13 @@
 				<p class="note">Fields marked with * are required.</p>
 				<label for="fullName">Full name *</label>
 				<input type="text" id="fullName" name="fullName" placeholder="e.g. Arta Krasniqi">
+				<p class="field-error" id="fullNameError"></p>
 				<label for="email">Email *</label>
 				<input type="email" id="email" name="email" placeholder="name@example.com">
+				<p class="field-error" id="emailError"></p>
 				<label for="phone">Phone (optional)</label>
 				<input type="tel" id="phone" name="phone" placeholder="044 123 456">
+				<p class="field-error" id="phoneError"></p>
 				<label for="subject">Subject *</label>
 				<select id="subject" name="subject">
 					<option value="">-- Choose a subject --</option>
@@ -110,8 +141,10 @@
 					<option value="long-term rental">Long-term rental</option>
 					<option value="something else">Something else</option>
 				</select>
+				<p class="field-error" id="subjectError"></p>
 				<label for="messageText">Your message *</label>
 				<textarea id="messageText" name="message" rows="5" placeholder="Write your question here (at least 10 characters)..."></textarea>
+				<p class="field-error" id="messageTextError"></p>
 				<p id="formMessage"></p>
 				<p class="center"><button type="button" onclick="sendMessage()">Send Message</button></p>
 			</form>
