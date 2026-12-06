@@ -1,6 +1,5 @@
 /* BEGIN JETA FAZLIU */
 
-// Price of each car per day (in euro)
 var carPrices = {
 	"Economy": 25,
 	"SUV": 45,
@@ -8,15 +7,11 @@ var carPrices = {
 	"Luxury": 70
 };
 
-// Prices of the extra services
-var gpsPrice = 3;          // per day
-var childSeatPrice = 5;    // per day
-var extraDriverPrice = 7;  // per day
-var airportPrice = 15;     // one time
+var gpsPrice = 3;
+var childSeatPrice = 5;
+var extraDriverPrice = 7;
+var airportPrice = 15;
 
-
-// Builds a Date from a date input and a time input.
-// Returns null if one of them is empty.
 function getDateTime(dateId, timeId) {
 	var date = document.getElementById(dateId).value;
 	var time = document.getElementById(timeId).value;
@@ -27,9 +22,6 @@ function getDateTime(dateId, timeId) {
 	return new Date(date + "T" + time);
 }
 
-
-// Counts the rental days. Every started 24 hours is one day.
-// Returns 0 if the dates are missing or wrong.
 function countDays() {
 	var pickup = getDateTime("pickupDate", "pickupTime");
 	var dropoff = getDateTime("returnDate", "returnTime");
@@ -38,7 +30,7 @@ function countDays() {
 		return 0;
 	}
 
-	var difference = dropoff - pickup;  // in milliseconds
+	var difference = dropoff - pickup;
 	if (difference <= 0) {
 		return 0;
 	}
@@ -47,8 +39,6 @@ function countDays() {
 	return Math.ceil(difference / oneDay);
 }
 
-
-// Adds up the price of all checked extras
 function getExtrasTotal(days) {
 	var total = 0;
 
@@ -67,8 +57,6 @@ function getExtrasTotal(days) {
 	return total;
 }
 
-
-// Returns a list (text) of the chosen extras
 function getExtrasList() {
 	var list = [];
 
@@ -91,8 +79,6 @@ function getExtrasList() {
 	return list.join(", ");
 }
 
-
-// Live summary: runs every time the car, dates or extras change
 function updateSummary() {
 	var car = document.getElementById("carType").value;
 	var days = countDays();
@@ -125,8 +111,6 @@ function updateSummary() {
 	document.getElementById("sumTotal").innerHTML = "&euro;" + total;
 }
 
-
-// Shows an error under a field and makes the field border red
 function showError(fieldId, errorId, message) {
 	document.getElementById(errorId).innerHTML = message;
 	if (fieldId != "") {
@@ -134,8 +118,6 @@ function showError(fieldId, errorId, message) {
 	}
 }
 
-
-// Removes all old error messages before checking again
 function clearErrors() {
 	var errors = document.getElementsByClassName("error");
 	for (var i = 0; i < errors.length; i++) {
@@ -149,35 +131,27 @@ function clearErrors() {
 	}
 }
 
-
-// Simple email check: something@something.something
 function isValidEmail(email) {
 	var pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 	return pattern.test(email);
 }
 
-
-// Simple phone check: optional + and 8 to 15 digits (spaces allowed)
 function isValidPhone(phone) {
 	var digits = phone.split(" ").join("");
 	var pattern = /^\+?[0-9]{8,15}$/;
 	return pattern.test(digits);
 }
 
-
-// Runs when the user clicks "Confirm Booking"
 function submitBooking() {
 	clearErrors();
 	var isValid = true;
 
-	// 1. Car
 	var car = document.getElementById("carType").value;
 	if (car == "") {
 		showError("carType", "carTypeError", "Please choose a vehicle type.");
 		isValid = false;
 	}
 
-	// 2. Dates and times
 	var pickup = getDateTime("pickupDate", "pickupTime");
 	var dropoff = getDateTime("returnDate", "returnTime");
 	var now = new Date();
@@ -198,7 +172,6 @@ function submitBooking() {
 		isValid = false;
 	}
 
-	// 3. Renter details
 	var name = document.getElementById("renterName").value.trim();
 	var email = document.getElementById("renterEmail").value.trim();
 	var phone = document.getElementById("renterPhone").value.trim();
@@ -234,7 +207,6 @@ function submitBooking() {
 		isValid = false;
 	}
 
-	// Stop here if something is wrong
 	if (!isValid) {
 		document.getElementById("formError").innerHTML = "Please fix the errors above and try again.";
 		return;
@@ -243,8 +215,6 @@ function submitBooking() {
 	showConfirmation(name, email, phone, car, pickup, dropoff);
 }
 
-
-// Turns a Date into easy-to-read text, e.g. 12/06/2026 at 10:30
 function formatDate(date) {
 	var day = date.getDate();
 	var month = date.getMonth() + 1;
@@ -260,8 +230,6 @@ function formatDate(date) {
 	return day + "/" + month + "/" + year + " at " + hours + ":" + minutes;
 }
 
-
-// Hides the form and shows the confirmation box with all the details
 function showConfirmation(name, email, phone, car, pickup, dropoff) {
 	var days = countDays();
 	var total = carPrices[car] * days + getExtrasTotal(days);
@@ -285,8 +253,6 @@ function showConfirmation(name, email, phone, car, pickup, dropoff) {
 	window.scrollTo(0, document.getElementById("bookingConfirmation").offsetTop - 20);
 }
 
-
-// Clears everything so the user can book again
 function newBooking() {
 	document.getElementById("carBooking").reset();
 	clearErrors();

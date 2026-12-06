@@ -1,6 +1,5 @@
 /* BEGIN JETA FAZLIU */
 
-/* Page section */
 .booking-page {
 	padding: 30px 0;
 }
@@ -9,7 +8,6 @@
 	overflow: hidden;
 }
 
-/* Form card on the left */
 .booking-form {
 	float: left;
 	width: 62%;
@@ -31,7 +29,6 @@
 	margin-top: 5px;
 }
 
-/* Orange circle with the step number */
 .step {
 	display: inline-block;
 	width: 28px;
@@ -82,12 +79,10 @@
 	border-color: #e8742a;
 }
 
-/* Red border on fields with a mistake */
 .booking-form .invalid {
 	border-color: #c0392b;
 }
 
-/* Checkbox rows */
 .booking-form label.check {
 	font-weight: normal;
 	color: #2b2b2b;
@@ -100,7 +95,6 @@
 	accent-color: #e8742a;
 }
 
-/* Two fields next to each other (date + time) */
 .half {
 	float: left;
 	width: 48%;
@@ -122,7 +116,6 @@
 	color: #e8742a;
 }
 
-/* Live summary on the right */
 .summary {
 	float: right;
 	width: 34%;
@@ -167,7 +160,6 @@
 	color: #cccccc;
 }
 
-/* Confirmation box */
 #bookingConfirmation {
 	display: none;
 	width: 60%;
@@ -189,7 +181,6 @@
 	border-bottom: 1px solid #eeeeee;
 }
 
-/* Small screens: stack form and summary */
 @media all and (max-width: 900px) {
 	.booking-form,
 	.summary {

@@ -33,11 +33,9 @@
 			<h2>Booking Form</h2>
 			<p class="intro">Fill in the form below. Fields marked with <span class="required">*</span> are required. Insurance and unlimited kilometres in Kosovo are always included.</p>
 
-			<!-- The form and the live summary sit side by side -->
 			<div id="bookingArea">
 				<form id="carBooking" class="booking-form" onsubmit="return false;">
 
-					<!-- 1. Car and extras -->
 					<div class="form-step">
 						<h3><span class="step">1</span> Choose Your Car</h3>
 
@@ -58,7 +56,6 @@
 						<label class="check"><input type="checkbox" id="airport" onchange="updateSummary()"> Airport pick-up (&euro;15 one time)</label>
 					</div>
 
-					<!-- 2. Dates and times -->
 					<div class="form-step">
 						<h3><span class="step">2</span> Pick-up &amp; Return</h3>
 
@@ -83,7 +80,6 @@
 						<p class="error" id="returnError"></p>
 					</div>
 
-					<!-- 3. Renter details -->
 					<div class="form-step">
 						<h3><span class="step">3</span> Your Details</h3>
 
@@ -108,7 +104,6 @@
 					<p class="center"><button type="button" onclick="submitBooking()">Confirm Booking</button></p>
 				</form>
 
-				<!-- Live price summary -->
 				<aside class="summary">
 					<h3>Your Booking</h3>
 					<table>
@@ -123,7 +118,6 @@
 				</aside>
 			</div>
 
-			<!-- Confirmation box (hidden until the booking is valid) -->
 			<div id="bookingConfirmation">
 				<h3>&#10004; Booking confirmed!</h3>
 				<p id="confirmIntro"></p>
