@@ -23,7 +23,7 @@ function sendMessage() {
 		showError("fullName", "");
 	}
 
-	if (email.indexOf("@") < 1 || email.lastIndexOf(".") < email.indexOf("@") + 2) {
+	if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
 		showError("email", "Please enter a valid email address.");
 		isValid = false;
 	} else {

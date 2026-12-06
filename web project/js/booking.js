@@ -186,6 +186,12 @@ function formatDate(date) {
 		date.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
 }
 
+function safeText(text) {
+	var div = document.createElement("div");
+	div.textContent = text;
+	return div.innerHTML;
+}
+
 function row(label, value) {
 	return "<tr><td>" + label + "</td><td>" + value + "</td></tr>";
 }
@@ -194,15 +200,15 @@ function showConfirmation(name, email, phone, car, pickup, dropoff) {
 	var days = countDays();
 	var total = carPrices[car] * days + getExtrasTotal(days);
 
-	setHTML("confirmIntro", "Thank you, <strong>" + name + "</strong>! Here is a summary of your booking:");
+	setHTML("confirmIntro", "Thank you, <strong>" + safeText(name) + "</strong>! Here is a summary of your booking:");
 	setHTML("confirmTable",
 		row("Car", car) +
 		row("Extras", getExtrasList()) +
 		row("Pick-up", formatDate(pickup)) +
 		row("Return", formatDate(dropoff)) +
 		row("Days", days) +
-		row("Email", email) +
-		row("Phone", phone) +
+		row("Email", safeText(email)) +
+		row("Phone", safeText(phone)) +
 		row("Total price", "&euro;" + total));
 
 	document.getElementById("bookingArea").style.display = "none";
