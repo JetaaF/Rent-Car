@@ -1,861 +1,281 @@
-/* BEGIN Olsa Salihu. */
-/* Assignment C (Assignments > WM1- Assignment C.pdf, page 2): required author marker comment */
+/* Olsa's work starts here */
 body {
-/* Lectures > W&M I - 05, slide 8: element (tag) selector */
 	margin: 0;
-	/* Lectures > W&M I - 06, slide 12: margin */
-	padding: 0;
-	/* Lectures > W&M I - 06, slide 12: padding */
 	font-family: "Segoe UI", Arial, sans-serif;
-	/* Lectures > W&M I - 05, slide 8: font-family */
 	color: #2b2b2b;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
 	background-color: #f7f5f2;
-	/* Lectures > W&M I - 05, slide 21: background-color */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-h1, h2, h3 {
-/* Lectures > W&M I - 05, slide 21: grouping selectors with a comma */
-	color: #1c2b4a;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 h2 {
-/* Lectures > W&M I - 05, slide 8: element (tag) selector */
+	color: #1c2b4a;
 	text-align: center;
-	/* Lectures > W&M I - 06, slide 4: text-align */
 	font-size: 2em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
-	margin-top: 0;
-	/* Lectures > W&M I - 06, slide 12: margin */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-a {
-/* Lectures > W&M I - 05, slide 8: element (tag) selector */
-	color: #e8742a;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .container {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
 	width: 90%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
 	margin: 0 auto;
-	/* Lectures > W&M I - 06, slide 12: margin + Lectures > W&M I - 08, slide 20: margin auto centers a box */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .center {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
 	text-align: center;
-	/* Lectures > W&M I - 06, slide 4: text-align */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 header {
-/* Lectures > W&M I - 05, slide 8: element (tag) selector */
 	background-color: #1c2b4a;
-	/* Lectures > W&M I - 05, slide 21: background-color */
 	padding: 15px 0;
-	/* Lectures > W&M I - 06, slide 12: padding */
-	position: relative;
-	/* Lectures > W&M I - 05, slide 35: relative positioning */
-	z-index: 10;
-	/* Lectures > W&M I - 05, slide 32: z-index */
-	box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
-	/* Lectures > W&M I - 07, slide 13: box-shadow + Lectures > W&M I - 07, slide 7: rgba */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-header .container {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
 	overflow: hidden;
-	/* Lectures > W&M I - 06, slide 5: overflow property (slide shows 'scroll'; 'hidden' is the same property, it hides what sticks out and keeps floated boxes inside their parent) */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .logo {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
 	float: left;
-	/* Lectures > W&M I - 06, slide 12: floating elements */
 	font-size: 1.8em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
 	font-weight: bold;
-	/* Lectures > W&M I - 05, slide 8: font-weight: bold */
 	color: white;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
 	text-decoration: none;
-	/* Lectures > W&M I - 05, slide 21: text-decoration */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .logo span {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
 	color: #e8742a;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 nav {
-/* Lectures > W&M I - 05, slide 8: element (tag) selector */
 	float: right;
-	/* Lectures > W&M I - 06, slide 12: floating elements */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 nav ul {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
 	margin: 0;
-	/* Lectures > W&M I - 06, slide 12: margin */
 	padding: 0;
-	/* Lectures > W&M I - 06, slide 12: padding */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 nav ul li {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
 	display: inline;
-	/* Lectures > W&M I - 06, slide 22: display property: block, inline or none */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 nav ul li a {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
 	display: block;
-	/* Lectures > W&M I - 06, slide 22: display property: block, inline or none */
 	float: left;
-	/* Lectures > W&M I - 06, slide 12: floating elements */
 	color: white;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
 	text-decoration: none;
-	/* Lectures > W&M I - 05, slide 21: text-decoration */
 	padding: 10px 15px;
-	/* Lectures > W&M I - 06, slide 12: padding */
 	margin-left: 5px;
-	/* Lectures > W&M I - 06, slide 12: margin */
 	border-radius: 5px;
-	/* Lectures > W&M I - 07, slide 6: border-radius (rounded corners) */
-	transition: background-color 0.3s;
-	/* Lectures > W&M I - 03, slide 3: table elements + Lectures > W&M I - 07, slide 6: #id selector */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 nav ul li a:hover,
-/* Lectures > W&M I - 05, slide 21: :hover pseudo-class (mouse over) */
 nav ul li a.active {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
 	background-color: #e8742a;
-	/* Lectures > W&M I - 05, slide 21: background-color */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .hero {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	height: 380px;
-	/* Lectures > W&M I - 06, slide 2: element height */
-	padding-top: 100px;
-	/* Lectures > W&M I - 06, slide 12: padding */
-	background-color: #1c2b4a;
-	/* Lectures > W&M I - 05, slide 21: background-color */
-	background-image: linear-gradient(rgba(28, 43, 74, 0.55), rgba(28, 43, 74, 0.75)), url("../images/hero.jpg");
-	/* Lectures > W&M I - 07, slide 24: multiple background images + Lectures > W&M I - 07, slide 16: linear-gradient + Lectures > W&M I - 07, slide 7: rgba colors */
-	background-position: center;
-	/* Lectures > W&M I - 05, slide 40: background-position */
-	background-repeat: no-repeat;
-	/* Lectures > W&M I - 05, slide 40: background-repeat */
+	padding: 120px 20px;
 	text-align: center;
-	/* Lectures > W&M I - 06, slide 4: text-align */
-	overflow: hidden;
-	/* Lectures > W&M I - 06, slide 5: overflow property (slide shows 'scroll'; 'hidden' is the same property, it hides what sticks out and keeps floated boxes inside their parent) */
+	background-image: linear-gradient(rgba(28, 43, 74, 0.6), rgba(28, 43, 74, 0.6)), url("../images/hero.jpg");
+	background-position: center;
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
-.hero-text {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	width: 90%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	margin: 0 auto;
-	/* Lectures > W&M I - 06, slide 12: margin + Lectures > W&M I - 08, slide 20: margin auto centers a box */
-	animation-name: slideIn;
-	/* Lectures > W&M I - 08, slide 5: animation-name */
-	animation-duration: 1.5s;
-	/* Lectures > W&M I - 08, slide 5: animation-duration */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.hero-text h1 {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
+.hero h1 {
 	color: white;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-	font-size: 3.2em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
-	margin: 10px 0;
-	/* Lectures > W&M I - 06, slide 12: margin */
+	font-size: 3em;
+	margin: 0;
 	text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7);
-	/* Lectures > W&M I - 07, slide 3: text-shadow + Lectures > W&M I - 07, slide 7: rgba */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
-.hero-text p {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
+.hero p {
 	color: white;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
 	font-size: 1.2em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
-	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
-	/* Lectures > W&M I - 07, slide 3: text-shadow + Lectures > W&M I - 07, slide 7: rgba */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-#greeting {
-/* Lectures > W&M I - 07, slide 6: #id selector */
-	color: #ffb27a;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-	font-weight: bold;
-	/* Lectures > W&M I - 05, slide 8: font-weight: bold */
-	font-size: 1.3em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-@keyframes slideIn {
-/* Lectures > W&M I - 08, slide 18: @keyframes rule */
-	from {
-	/* Lectures > W&M I - 08, slide 18: keyframes 'from' step */
-		opacity: 0;
-		/* Lectures > W&M I - 08, slide 4: opacity */
-		transform: scale(0.8);
-		/* Lectures > W&M I - 03, slide 3: table elements + Lectures > W&M I - 07, slide 6: #id selector */
-	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-	to {
-	/* Lectures > W&M I - 08, slide 18: keyframes 'to' step */
-		opacity: 1;
-		/* Lectures > W&M I - 08, slide 4: opacity */
-		transform: scale(1);
-		/* Lectures > W&M I - 03, slide 3: table elements + Lectures > W&M I - 07, slide 6: #id selector */
-	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .btn,
-/* Lectures > W&M I - 05, slide 21: grouping selectors with a comma */
 button {
-/* Lectures > W&M I - 05, slide 8: element (tag) selector */
 	display: inline;
-	/* Lectures > W&M I - 06, slide 22: display property: block, inline or none */
 	background-color: #e8742a;
-	/* Lectures > W&M I - 05, slide 21: background-color */
 	color: white;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
 	font-size: 1em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
 	font-weight: bold;
-	/* Lectures > W&M I - 05, slide 8: font-weight: bold */
 	text-decoration: none;
-	/* Lectures > W&M I - 05, slide 21: text-decoration */
 	padding: 12px 25px;
-	/* Lectures > W&M I - 06, slide 12: padding */
-	margin: 10px 5px;
-	/* Lectures > W&M I - 06, slide 12: margin */
 	border: 2px solid #e8742a;
-	/* Lectures > W&M I - 06, slide 7: border (width, style, color) */
 	border-radius: 30px;
-	/* Lectures > W&M I - 07, slide 6: border-radius (rounded corners) */
-	transition: background-color 0.3s, color 0.3s;
-	/* Lectures > W&M I - 03, slide 3: table elements + Lectures > W&M I - 07, slide 6: #id selector */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .btn:hover,
-/* Lectures > W&M I - 05, slide 21: :hover pseudo-class (mouse over) */
 button:hover {
-/* Lectures > W&M I - 05, slide 21: :hover pseudo-class (mouse over) */
 	background-color: white;
-	/* Lectures > W&M I - 05, slide 21: background-color */
 	color: #e8742a;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
-.btn-light {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	background-color: transparent;
-	/* Lectures > W&M I - 07, slide 7: transparent color */
-	border-color: white;
-	/* Lectures > W&M I - 06, slide 7: border-color */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.booking {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	background-color: white;
-	/* Lectures > W&M I - 05, slide 21: background-color */
-	width: 80%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	margin: -50px auto 0 auto;
-	/* Lectures > W&M I - 06, slide 12: margin + Lectures > W&M I - 08, slide 20: margin auto centers a box */
+.showcase {
 	padding: 30px 0;
-	/* Lectures > W&M I - 06, slide 12: padding */
-	border-radius: 12px;
-	/* Lectures > W&M I - 07, slide 6: border-radius (rounded corners) */
-	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
-	/* Lectures > W&M I - 07, slide 13: box-shadow + Lectures > W&M I - 07, slide 7: rgba */
-	position: relative;
-	/* Lectures > W&M I - 05, slide 35: relative positioning */
-	z-index: 5;
-	/* Lectures > W&M I - 05, slide 32: z-index */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.form-columns {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	overflow: hidden;
-	/* Lectures > W&M I - 06, slide 5: overflow property (slide shows 'scroll'; 'hidden' is the same property, it hides what sticks out and keeps floated boxes inside their parent) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-fieldset {
-/* Lectures > W&M I - 05, slide 8: element (tag) selector */
-	float: left;
-	/* Lectures > W&M I - 06, slide 12: floating elements */
-	width: 26%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	margin: 0 1% 15px 1%;
-	/* Lectures > W&M I - 06, slide 12: margin */
-	padding: 10px 1.5%;
-	/* Lectures > W&M I - 06, slide 12: padding */
-	border: 2px solid #f3d3bd;
-	/* Lectures > W&M I - 06, slide 7: border (width, style, color) */
-	border-radius: 10px;
-	/* Lectures > W&M I - 07, slide 6: border-radius (rounded corners) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-legend {
-/* Lectures > W&M I - 05, slide 8: element (tag) selector */
-	color: #e8742a;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-	font-weight: bold;
-	/* Lectures > W&M I - 05, slide 8: font-weight: bold */
-	padding: 0 8px;
-	/* Lectures > W&M I - 06, slide 12: padding */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-#bookingForm label {
-/* Lectures > W&M I - 07, slide 6: #id selector + Lectures > W&M I - 05, slide 21: descendant selector */
-	display: block;
-	/* Lectures > W&M I - 06, slide 22: display property: block, inline or none */
-	font-weight: bold;
-	/* Lectures > W&M I - 05, slide 8: font-weight: bold */
-	margin: 10px 0 5px 0;
-	/* Lectures > W&M I - 06, slide 12: margin */
-	color: #1c2b4a;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-#bookingForm input,
-/* Lectures > W&M I - 07, slide 6: #id selector + Lectures > W&M I - 05, slide 21: descendant selector */
-#bookingForm select,
-/* Lectures > W&M I - 07, slide 6: #id selector + Lectures > W&M I - 05, slide 21: descendant selector */
-#bookingForm textarea {
-/* Lectures > W&M I - 07, slide 6: #id selector + Lectures > W&M I - 05, slide 21: descendant selector */
-	width: 90%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	padding: 8px;
-	/* Lectures > W&M I - 06, slide 12: padding */
-	font-size: 1em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
-	font-family: "Segoe UI", Arial, sans-serif;
-	/* Lectures > W&M I - 05, slide 8: font-family */
-	border: 1px solid #bbbbbb;
-	/* Lectures > W&M I - 06, slide 7: border (width, style, color) */
-	border-radius: 6px;
-	/* Lectures > W&M I - 07, slide 6: border-radius (rounded corners) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-#bookingForm textarea {
-/* Lectures > W&M I - 07, slide 6: #id selector + Lectures > W&M I - 05, slide 21: descendant selector */
-	width: 95%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-#formMessage {
-/* Lectures > W&M I - 07, slide 6: #id selector */
-	text-align: center;
-	/* Lectures > W&M I - 06, slide 4: text-align */
-	font-weight: bold;
-	/* Lectures > W&M I - 05, slide 8: font-weight: bold */
-	font-size: 1.1em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-#confirmation {
-/* Lectures > W&M I - 07, slide 6: #id selector */
-	display: none;
-	/* Lectures > W&M I - 06, slide 22: display property: block, inline or none */
-	width: 80%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	margin: 0 auto;
-	/* Lectures > W&M I - 06, slide 12: margin + Lectures > W&M I - 08, slide 20: margin auto centers a box */
-	padding: 10px 20px;
-	/* Lectures > W&M I - 06, slide 12: padding */
-	text-align: center;
-	/* Lectures > W&M I - 06, slide 4: text-align */
-	background-color: #eafaf1;
-	/* Lectures > W&M I - 05, slide 21: background-color */
-	border: 2px solid #1e8449;
-	/* Lectures > W&M I - 06, slide 7: border (width, style, color) */
-	border-radius: 10px;
-	/* Lectures > W&M I - 07, slide 6: border-radius (rounded corners) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-#confirmation h3 {
-/* Lectures > W&M I - 07, slide 6: #id selector */
-	color: #1e8449;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-	font-size: 1.6em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.about {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	padding: 60px 0 30px 0;
-	/* Lectures > W&M I - 06, slide 12: padding */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.intro {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	text-align: center;
-	/* Lectures > W&M I - 06, slide 4: text-align */
-	font-size: 1.15em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
-	width: 80%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	margin: 0 auto 30px auto;
-	/* Lectures > W&M I - 06, slide 12: margin + Lectures > W&M I - 08, slide 20: margin auto centers a box */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.reasons {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	overflow: hidden;
-	/* Lectures > W&M I - 06, slide 5: overflow property (slide shows 'scroll'; 'hidden' is the same property, it hides what sticks out and keeps floated boxes inside their parent) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.reason {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	float: left;
-	/* Lectures > W&M I - 06, slide 12: floating elements */
-	width: 29%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	margin: 0 2%;
-	/* Lectures > W&M I - 06, slide 12: margin */
-	padding: 0 0 10px 0;
-	/* Lectures > W&M I - 06, slide 12: padding */
-	text-align: center;
-	/* Lectures > W&M I - 06, slide 4: text-align */
-	border-top: 4px solid #e8742a;
-	/* Lectures > W&M I - 06, slide 23: border-top */
-	background-color: white;
-	/* Lectures > W&M I - 05, slide 21: background-color */
-	border-radius: 0 0 10px 10px;
-	/* Lectures > W&M I - 07, slide 6: border-radius (rounded corners) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.reason p {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
-	padding: 0 15px;
-	/* Lectures > W&M I - 06, slide 12: padding */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.fleet-preview {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	background-color: #1c2b4a;
-	/* Lectures > W&M I - 05, slide 21: background-color */
-	padding: 50px 0;
-	/* Lectures > W&M I - 06, slide 12: padding */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.fleet-preview h2 {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
-	color: white;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .cards {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
 	overflow: hidden;
-	/* Lectures > W&M I - 06, slide 5: overflow property (slide shows 'scroll'; 'hidden' is the same property, it hides what sticks out and keeps floated boxes inside their parent) */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
+
+#deals {
+	display: none;
+}
 
 .card {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
+	display: block;
 	float: left;
-	/* Lectures > W&M I - 06, slide 12: floating elements */
 	width: 23%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
 	margin: 1%;
-	/* Lectures > W&M I - 06, slide 12: margin */
 	background-color: white;
-	/* Lectures > W&M I - 05, slide 21: background-color */
+	color: #2b2b2b;
+	text-decoration: none;
 	border-radius: 10px;
-	/* Lectures > W&M I - 07, slide 6: border-radius (rounded corners) */
 	overflow: hidden;
-	/* Lectures > W&M I - 06, slide 5: overflow property (slide shows 'scroll'; 'hidden' is the same property, it hides what sticks out and keeps floated boxes inside their parent) */
-	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-	/* Lectures > W&M I - 07, slide 13: box-shadow + Lectures > W&M I - 07, slide 7: rgba */
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 	transition: transform 0.4s;
-	/* Lectures > W&M I - 03, slide 3: table elements + Lectures > W&M I - 07, slide 6: #id selector */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .card:hover {
-/* Lectures > W&M I - 05, slide 21: :hover pseudo-class (mouse over) */
 	transform: scale(1.05);
-	/* Lectures > W&M I - 03, slide 3: table elements + Lectures > W&M I - 07, slide 6: #id selector */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .card img {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
 	width: 100%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
 	height: 160px;
-	/* Lectures > W&M I - 06, slide 2: element height */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .card h3,
-/* Lectures > W&M I - 05, slide 21: grouping selectors with a comma */
 .card p {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
 	margin: 10px 15px;
-	/* Lectures > W&M I - 06, slide 12: margin */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .price {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
 	color: #e8742a;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-	font-size: 1.1em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-#priceTable {
-/* Lectures > W&M I - 07, slide 6: #id selector */
-	display: none;
-	/* Lectures > W&M I - 06, slide 22: display property: block, inline or none */
-	width: 80%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	margin: 20px auto 0 auto;
-	/* Lectures > W&M I - 06, slide 12: margin + Lectures > W&M I - 08, slide 20: margin auto centers a box */
-	background-color: white;
-	/* Lectures > W&M I - 05, slide 21: background-color */
-	border-radius: 10px;
-	/* Lectures > W&M I - 07, slide 6: border-radius (rounded corners) */
-	text-align: center;
-	/* Lectures > W&M I - 06, slide 4: text-align */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-#priceTable caption {
-/* Lectures > W&M I - 03, slide 3: table elements + Lectures > W&M I - 07, slide 6: #id selector */
-	color: white;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
 	font-weight: bold;
-	/* Lectures > W&M I - 05, slide 8: font-weight: bold */
-	padding: 10px;
-	/* Lectures > W&M I - 06, slide 12: padding */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
-#priceTable th {
-/* Lectures > W&M I - 03, slide 3: table elements + Lectures > W&M I - 07, slide 6: #id selector */
-	background-color: #e8742a;
-	/* Lectures > W&M I - 05, slide 21: background-color */
-	color: white;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-	padding: 12px;
-	/* Lectures > W&M I - 06, slide 12: padding */
+.price del {
+	color: #999999;
+	font-weight: normal;
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-#priceTable td {
-/* Lectures > W&M I - 03, slide 3: table elements + Lectures > W&M I - 07, slide 6: #id selector */
-	padding: 10px;
-	/* Lectures > W&M I - 06, slide 12: padding */
-	border-top: 1px solid #dddddd;
-	/* Lectures > W&M I - 06, slide 23: border-top */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-#priceTable tr:hover td {
-/* Lectures > W&M I - 05, slide 21: :hover pseudo-class (mouse over) */
-	background-color: #fdeee3;
-	/* Lectures > W&M I - 05, slide 21: background-color */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .services {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	padding: 50px 0;
-	/* Lectures > W&M I - 06, slide 12: padding */
+	background-color: #1c2b4a;
+	padding: 30px 0;
 	overflow: hidden;
-	/* Lectures > W&M I - 06, slide 5: overflow property (slide shows 'scroll'; 'hidden' is the same property, it hides what sticks out and keeps floated boxes inside their parent) */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
+
+.services h2 {
+	color: white;
+}
 
 .service {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
 	float: left;
-	/* Lectures > W&M I - 06, slide 12: floating elements */
-	width: 46%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	margin: 2%;
-	/* Lectures > W&M I - 06, slide 12: margin */
+	width: 31%;
+	margin: 1%;
 	background-color: white;
-	/* Lectures > W&M I - 05, slide 21: background-color */
 	border-radius: 10px;
-	/* Lectures > W&M I - 07, slide 6: border-radius (rounded corners) */
 	overflow: hidden;
-	/* Lectures > W&M I - 06, slide 5: overflow property (slide shows 'scroll'; 'hidden' is the same property, it hides what sticks out and keeps floated boxes inside their parent) */
-	box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
-	/* Lectures > W&M I - 07, slide 13: box-shadow + Lectures > W&M I - 07, slide 7: rgba */
+	text-align: center;
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 .service img {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
+	width: 100%;
+	height: 150px;
+}
+
+.why {
+	padding: 30px 0;
+	overflow: hidden;
+}
+
+.reason {
 	float: left;
-	/* Lectures > W&M I - 06, slide 12: floating elements */
-	width: 40%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	height: 170px;
-	/* Lectures > W&M I - 06, slide 2: element height */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.service-text {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
-	float: left;
-	/* Lectures > W&M I - 06, slide 12: floating elements */
-	width: 52%;
-	/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	padding: 0 4%;
-	/* Lectures > W&M I - 06, slide 12: padding */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.service-text h3 {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
-	margin-top: 15px;
-	/* Lectures > W&M I - 06, slide 12: margin */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.cta {
-/* Lectures > W&M I - 05, slide 8: class selector .name */
+	width: 29%;
+	margin: 0 2%;
+	padding-bottom: 10px;
 	text-align: center;
-	/* Lectures > W&M I - 06, slide 4: text-align */
-	padding: 50px 20px;
-	/* Lectures > W&M I - 06, slide 12: padding */
-	background-image: linear-gradient(to right, #e8742a, #c4531a);
-	/* Lectures > W&M I - 07, slide 16: linear-gradient (to right) */
-	color: white;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.cta h2 {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
-	color: white;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.cta .btn {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
-	background-color: #1c2b4a;
-	/* Lectures > W&M I - 05, slide 21: background-color */
-	border-color: #1c2b4a;
-	/* Lectures > W&M I - 06, slide 7: border-color */
-}
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-.cta .btn:hover {
-/* Lectures > W&M I - 05, slide 21: :hover pseudo-class (mouse over) */
 	background-color: white;
-	/* Lectures > W&M I - 05, slide 21: background-color */
-	color: #1c2b4a;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
+	border-top: 4px solid #e8742a;
+	border-radius: 0 0 10px 10px;
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
+
+.reason p {
+	padding: 0 15px;
+}
 
 footer {
-/* Lectures > W&M I - 05, slide 8: element (tag) selector */
 	background-color: #111b2e;
-	/* Lectures > W&M I - 05, slide 21: background-color */
 	color: #cccccc;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
 	text-align: center;
-	/* Lectures > W&M I - 06, slide 4: text-align */
-	padding: 25px 0;
-	/* Lectures > W&M I - 06, slide 12: padding */
-	font-size: 0.9em;
-	/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
+	padding: 20px 0;
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 footer a {
-/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
 	color: #ffb27a;
-	/* Lectures > W&M I - 05, slide 4: color + Lectures > W&M I - 07, slide 7: hex / rgba colors */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
+
+.footer-links a {
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+.welcome {
+	padding: 30px 0 10px 0;
+	text-align: center;
+}
+
+.welcome p {
+	font-size: 1.1em;
+	width: 80%;
+	margin: 0 auto 15px auto;
+}
+
+.intro {
+	text-align: center;
+	width: 80%;
+	margin: 0 auto 25px auto;
+}
+
+.services .intro {
+	color: white;
+}
+
+.tips {
+	padding: 10px 0 30px 0;
+}
+
+.tips p {
+	width: 80%;
+	margin: 0 auto 15px auto;
+}
 
 @media all and (max-width: 900px) {
-/* Lectures > W&M I - 08, slide 27: @media rule with max-width (different layout on small screens) */
 	.card {
-	/* Lectures > W&M I - 05, slide 8: class selector .name */
 		width: 48%;
-		/* Lectures > W&M I - 06, slide 2: element width (px / %) */
 	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-	.service {
-	/* Lectures > W&M I - 05, slide 8: class selector .name */
-		width: 96%;
-		/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-	fieldset {
-	/* Lectures > W&M I - 05, slide 8: element (tag) selector */
-		width: 44%;
-		/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 @media all and (max-width: 580px) {
-/* Lectures > W&M I - 08, slide 27: @media rule with max-width (different layout on small screens) */
 	.logo,
-	/* Lectures > W&M I - 05, slide 21: grouping selectors with a comma */
 	nav {
-	/* Lectures > W&M I - 05, slide 8: element (tag) selector */
 		display: block;
-		/* Lectures > W&M I - 06, slide 22: display property: block, inline or none */
 		float: none;
-		/* Lectures > W&M I - 06, slide 12: floating elements */
 		text-align: center;
-		/* Lectures > W&M I - 06, slide 4: text-align */
 	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
 	nav ul li a {
-	/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
 		float: none;
-		/* Lectures > W&M I - 06, slide 12: floating elements */
 		display: inline;
-		/* Lectures > W&M I - 06, slide 22: display property: block, inline or none */
-		padding: 8px;
-		/* Lectures > W&M I - 06, slide 12: padding */
-		font-size: 0.9em;
-		/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
+		padding: 4px 8px;
 	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
-	.hero-text h1 {
-	/* Lectures > W&M I - 05, slide 21: descendant selector (e.g. li em) */
-		font-size: 2.2em;
-		/* Lectures > W&M I - 05, slide 4: font-size (px / em) */
+	.hero h1 {
+		font-size: 2em;
 	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 
-	.hero {
-	/* Lectures > W&M I - 05, slide 8: class selector .name */
-		height: auto;
-		/* Lectures > W&M I - 06, slide 2: element height */
-		padding: 60px 0 90px 0;
-		/* Lectures > W&M I - 06, slide 12: padding */
-	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-	fieldset,
-	/* Lectures > W&M I - 05, slide 21: grouping selectors with a comma */
 	.card,
-	/* Lectures > W&M I - 05, slide 21: grouping selectors with a comma */
+	.service,
 	.reason {
-	/* Lectures > W&M I - 05, slide 8: class selector .name */
 		width: 96%;
-		/* Lectures > W&M I - 06, slide 2: element width (px / %) */
 		margin: 2%;
-		/* Lectures > W&M I - 06, slide 12: margin */
 	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-	.service img,
-	/* Lectures > W&M I - 05, slide 21: grouping selectors with a comma */
-	.service-text {
-	/* Lectures > W&M I - 05, slide 8: class selector .name */
-		float: none;
-		/* Lectures > W&M I - 06, slide 12: floating elements */
-		width: 100%;
-		/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-	.service-text {
-	/* Lectures > W&M I - 05, slide 8: class selector .name */
-		width: 92%;
-		/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-	#priceTable {
-	/* Lectures > W&M I - 07, slide 6: #id selector */
-		width: 100%;
-		/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-	.booking {
-	/* Lectures > W&M I - 05, slide 8: class selector .name */
-		width: 94%;
-		/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-
-	fieldset {
-	/* Lectures > W&M I - 05, slide 8: element (tag) selector */
-		width: 90%;
-		/* Lectures > W&M I - 06, slide 2: element width (px / %) */
-	}
-	/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
 }
-/* end of the CSS rule (curly braces, Lectures > W&M I - 05, slide 8: style rules) */
-/* END Olsa Salihu. */
-/* Assignment C (Assignments > WM1- Assignment C.pdf, page 2): required author marker comment */
+/* Olsa's work ends here */
