@@ -1,0 +1,151 @@
+<!-- BEGIN JETA FAZLIU -->
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Ulpiana Cars | Book a Car</title>
+		<link rel="stylesheet" type="text/css" href="css/style.css">
+		<link rel="stylesheet" type="text/css" href="css/booking.css">
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<a href="index.html" class="logo">Ulpiana <span>Cars</span></a>
+				<nav>
+					<ul>
+						<li><a href="index.html">Home</a></li>
+						<li><a href="cars.html">Cars</a></li>
+						<li><a href="booking.html" class="nav-book active">Book Now</a></li>
+						<li><a href="about.html">About Us</a></li>
+						<li><a href="about.html#contact">Contact Us</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<section class="hero">
+			<h1>Book Your Car</h1>
+			<p>Choose your car, pick your dates and see the price right away.</p>
+		</section>
+
+		<section class="booking-page container">
+			<h2>Booking Form</h2>
+			<p class="intro">Fill in the form below. Fields marked with <span class="required">*</span> are required. Insurance and unlimited kilometres in Kosovo are always included.</p>
+
+			<!-- The form and the live summary sit side by side -->
+			<div id="bookingArea">
+				<form id="carBooking" class="booking-form" onsubmit="return false;">
+
+					<!-- 1. Car and extras -->
+					<div class="form-step">
+						<h3><span class="step">1</span> Choose Your Car</h3>
+
+						<label for="carType">Vehicle type <span class="required">*</span></label>
+						<select id="carType" onchange="updateSummary()">
+							<option value="">-- Choose a car --</option>
+							<option value="Economy">Economy &ndash; &euro;25 / day</option>
+							<option value="SUV">SUV &ndash; &euro;45 / day</option>
+							<option value="Van">Van &ndash; &euro;55 / day</option>
+							<option value="Luxury">Luxury &ndash; &euro;70 / day</option>
+						</select>
+						<p class="error" id="carTypeError"></p>
+
+						<p class="group-label">Extra services</p>
+						<label class="check"><input type="checkbox" id="gps" onchange="updateSummary()"> GPS navigation (&euro;3 / day)</label>
+						<label class="check"><input type="checkbox" id="childSeat" onchange="updateSummary()"> Child seat (&euro;5 / day)</label>
+						<label class="check"><input type="checkbox" id="extraDriver" onchange="updateSummary()"> Additional driver (&euro;7 / day)</label>
+						<label class="check"><input type="checkbox" id="airport" onchange="updateSummary()"> Airport pick-up (&euro;15 one time)</label>
+					</div>
+
+					<!-- 2. Dates and times -->
+					<div class="form-step">
+						<h3><span class="step">2</span> Pick-up &amp; Return</h3>
+
+						<div class="half">
+							<label for="pickupDate">Pick-up date <span class="required">*</span></label>
+							<input type="date" id="pickupDate" onchange="updateSummary()">
+						</div>
+						<div class="half">
+							<label for="pickupTime">Pick-up time <span class="required">*</span></label>
+							<input type="time" id="pickupTime" onchange="updateSummary()">
+						</div>
+						<p class="error" id="pickupError"></p>
+
+						<div class="half">
+							<label for="returnDate">Return date <span class="required">*</span></label>
+							<input type="date" id="returnDate" onchange="updateSummary()">
+						</div>
+						<div class="half">
+							<label for="returnTime">Return time <span class="required">*</span></label>
+							<input type="time" id="returnTime" onchange="updateSummary()">
+						</div>
+						<p class="error" id="returnError"></p>
+					</div>
+
+					<!-- 3. Renter details -->
+					<div class="form-step">
+						<h3><span class="step">3</span> Your Details</h3>
+
+						<label for="renterName">Full name <span class="required">*</span></label>
+						<input type="text" id="renterName" placeholder="e.g. Arta Krasniqi">
+						<p class="error" id="nameError"></p>
+
+						<label for="renterEmail">Email <span class="required">*</span></label>
+						<input type="email" id="renterEmail" placeholder="name@example.com">
+						<p class="error" id="emailError"></p>
+
+						<label for="renterPhone">Phone number <span class="required">*</span></label>
+						<input type="tel" id="renterPhone" placeholder="e.g. +383 44 123 456">
+						<p class="error" id="phoneError"></p>
+
+						<label class="check"><input type="checkbox" id="ageCheck"> I am 21 years or older <span class="required">*</span></label>
+						<label class="check"><input type="checkbox" id="licenseCheck"> I have held a driving licence for at least 2 years <span class="required">*</span></label>
+						<p class="error" id="checksError"></p>
+					</div>
+
+					<p class="error center" id="formError"></p>
+					<p class="center"><button type="button" onclick="submitBooking()">Confirm Booking</button></p>
+				</form>
+
+				<!-- Live price summary -->
+				<aside class="summary">
+					<h3>Your Booking</h3>
+					<table>
+						<tr><td>Car</td><td id="sumCar">&ndash;</td></tr>
+						<tr><td>Price per day</td><td id="sumDayPrice">&ndash;</td></tr>
+						<tr><td>Number of days</td><td id="sumDays">&ndash;</td></tr>
+						<tr><td>Car total</td><td id="sumCarTotal">&euro;0</td></tr>
+						<tr><td>Extras</td><td id="sumExtras">&euro;0</td></tr>
+						<tr class="total"><td>Total</td><td id="sumTotal">&euro;0</td></tr>
+					</table>
+					<p class="note">Every started 24 hours counts as one day.</p>
+				</aside>
+			</div>
+
+			<!-- Confirmation box (hidden until the booking is valid) -->
+			<div id="bookingConfirmation">
+				<h3>&#10004; Booking confirmed!</h3>
+				<p id="confirmIntro"></p>
+				<table id="confirmTable"></table>
+				<p>No payment is needed now. When you pick up the car, please bring your licence, ID and a card for the deposit.</p>
+				<p class="center"><button type="button" onclick="newBooking()">Make Another Booking</button></p>
+			</div>
+		</section>
+
+		<footer>
+			<p class="footer-links">
+				<a href="index.html">Home</a> |
+				<a href="cars.html">Cars</a> |
+				<a href="booking.html">Book Now</a> |
+				<a href="about.html">About Us</a> |
+				<a href="about.html#contact">Contact Us</a>
+			</p>
+			<p>Rr. Agim Ramadani 15, Prishtina | +383 44 123 456 | <a href="mailto:info@ulpianacars.com">info@ulpianacars.com</a></p>
+			<p>&copy; 2026 Ulpiana Cars &ndash; Group C</p>
+		</footer>
+
+		<script src="js/booking.js"></script>
+	</body>
+</html>
+<!-- END JETA FAZLIU -->
